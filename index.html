@@ -254,8 +254,7 @@
   </main>
 
   <script>
-    // Ganti dengan URL Web App Google Apps Script kamu (/exec)
-    const APPS_SCRIPT_URL = "TEMPEL_WEB_APP_URL_KAMU_DI_SINI";
+    const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwEYrpObEaFrVoPmk6nU_ectTUSU20KsM27X7vO3iDd0Qv4g-Umw7KroUD3Ituak-RwEA/exec";
     const HISTORY_KEY = "cb88_collector_ticket_history_v1";
 
     const TIERS = [
@@ -459,7 +458,7 @@
       } catch (err) {
         resultBox.innerHTML = `
           <p class="text-rose-400 font-bold text-xs">Gagal membaca data COLLECTOR TICKET</p>
-          <p class="text-slate-400 text-[11px] mt-1">Pastikan APPS_SCRIPT_URL sudah diisi URL /exec yang valid.</p>
+          <p class="text-slate-400 text-[11px] mt-1">Periksa izin Web App (Anyone) atau coba tes URL /exec langsung di browser.</p>
         `;
       } finally {
         cekBtn.disabled = false;
