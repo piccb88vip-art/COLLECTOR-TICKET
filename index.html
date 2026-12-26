@@ -141,7 +141,6 @@
             >+</button>
           </div>
 
-          <!-- Preset Tier Cepat -->
           <div class="grid grid-cols-4 gap-1.5 mt-2">
             <button type="button" data-tier="10" class="tier-btn py-1 rounded bg-[#102046] border border-[#d4af37]/40 text-xs font-semibold hover:border-[#ffd700] cursor-pointer">10</button>
             <button type="button" data-tier="15" class="tier-btn py-1 rounded bg-[#102046] border border-[#d4af37]/40 text-xs font-semibold hover:border-[#ffd700] cursor-pointer">15</button>
@@ -150,7 +149,6 @@
           </div>
         </div>
 
-        <!-- Ringkasan Pembulatan & Bonus -->
         <div class="rounded-lg bg-[#102046]/80 border border-[#d4af37]/30 p-2.5 text-xs space-y-1">
           <div class="flex justify-between">
             <span class="text-slate-300">Pembulatan Klaim:</span>
@@ -239,7 +237,6 @@
       return "Rp" + Number(num || 0).toLocaleString("id-ID");
     }
 
-    // Pembulatan ke tier valid terdekat (floor ke bawah, lalu dibatasi saldo aktif)
     function roundClaimTicket(rawValue, maxSaldo) {
       const val = Math.floor(Number(rawValue) || 0);
       if (val < 10 || maxSaldo < 10) {
@@ -247,7 +244,6 @@
       }
 
       const capped = Math.min(val, maxSaldo);
-      // Cari tier terbesar yang <= capped
       let chosen = null;
       for (const t of TIERS) {
         if (capped >= t.ticket) chosen = t;
@@ -287,7 +283,6 @@
       }
     }
 
-    // STEP 1: CEK TICKET
     async function handleCek() {
       const userId = userInput.value.trim();
       if (!userId) {
@@ -315,7 +310,6 @@
           verifiedIdText.textContent = currentUserId;
           saldoTicketText.textContent = `${currentSaldoTicket} Ticket`;
 
-          // Default pembulatan awal ke tier tertinggi yang terjangkau
           const defaultTier = roundClaimTicket(currentSaldoTicket, currentSaldoTicket);
           claimInput.value = defaultTier.valid ? defaultTier.ticket : 10;
           updateRoundingPreview();
@@ -339,7 +333,6 @@
       }
     }
 
-    // STEP 2: KIRIM KLAIM (SUDAH DIBULATKAN)
     async function handleClaim() {
       const calc = roundClaimTicket(claimInput.value, currentSaldoTicket);
       if (!calc.valid) {
@@ -380,7 +373,6 @@
       }
     }
 
-    // Event Listeners
     cekBtn.addEventListener("click", handleCek);
     userInput.addEventListener("keydown", (e) => { if (e.key === "Enter") handleCek(); });
 
