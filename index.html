@@ -65,17 +65,6 @@
 </head>
 <body class="min-h-screen w-full text-white bg-grid flex flex-col items-center justify-center p-4 sm:p-6">
 
-  <!-- Ambient Top Badge -->
-  <div class="w-full max-w-[460px] flex items-center justify-between mb-3 px-1">
-    <div class="inline-flex items-center gap-2 rounded-full bg-[#0d1b3e]/90 border border-[#d4af37]/40 px-3 py-1 text-[11px] font-semibold text-slate-200">
-      <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
-      COLLECTOR TICKET LIVE
-    </div>
-    <span class="text-[11px] font-semibold tracking-wider text-[#ffd700]/90 uppercase">
-      Reset Senin
-    </span>
-  </div>
-
   <!-- Main Card -->
   <main class="w-full max-w-[460px] rounded-3xl bg-gradient-to-b from-[#112352]/95 via-[#0c1938]/95 to-[#071024]/98 backdrop-blur-xl gold-border-glow overflow-hidden">
 
@@ -87,23 +76,28 @@
         class="w-full h-44 sm:h-48 object-cover block"
       />
       <div class="absolute inset-0 bg-gradient-to-t from-[#071024] via-transparent to-transparent"></div>
-      <div class="absolute bottom-3 left-4 right-4 flex items-end justify-between gap-2">
-        <div>
-          <span class="inline-block text-[10px] font-bold uppercase tracking-widest px-2 py-0.5 rounded bg-[#ffd700] text-[#071024] mb-1">
-            Official Event
-          </span>
-          <h1 class="text-lg sm:text-xl font-extrabold tracking-tight text-white drop-shadow">
-            COLLECTOR <span class="text-[#ffd700]">TICKET</span>
-          </h1>
-        </div>
-        <div class="text-right text-[11px] text-slate-200 bg-[#071024]/80 border border-[#d4af37]/40 rounded-xl px-2.5 py-1.5 backdrop-blur">
-          <div class="font-bold text-[#ffd700]">&gt; Rp25.000</div>
-          <div class="text-[10px] text-slate-300">= 1 Ticket</div>
-        </div>
+      <div class="absolute bottom-3 left-4 right-4">
+        <span class="inline-block text-[10px] font-bold uppercase tracking-widest px-2 py-0.5 rounded bg-[#ffd700] text-[#071024] mb-1">
+          Official Event
+        </span>
+        <h1 class="text-lg sm:text-xl font-extrabold tracking-tight text-white drop-shadow">
+          COLLECTOR <span class="text-[#ffd700]">TICKET</span>
+        </h1>
       </div>
     </div>
 
     <div class="p-4 sm:p-5 space-y-4">
+
+      <!-- Info Reset di dalam kartu -->
+      <div class="flex items-center justify-between rounded-2xl bg-[#050c1c] border border-[#d4af37]/30 px-3.5 py-2 text-[11px]">
+        <span class="inline-flex items-center gap-2 font-semibold text-slate-200">
+          <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          COLLECTOR TICKET LIVE
+        </span>
+        <span class="font-semibold tracking-wider text-[#ffd700] uppercase">
+          TICKET DI RESET SETIAP HARI SENIN
+        </span>
+      </div>
 
       <!-- Stepper -->
       <div class="grid grid-cols-2 gap-2 p-1 rounded-2xl bg-[#050b18] border border-white/10">
@@ -135,7 +129,7 @@
           <input
             type="text"
             id="userInput"
-            placeholder="Contoh: hoky99"
+            placeholder="Masukkan Username / ID"
             autocomplete="off"
             class="flex-1 min-w-0 px-3.5 py-3 rounded-xl bg-[#050c1c] border border-[#d4af37]/60 text-white placeholder-slate-500 text-sm font-medium focus:outline-none focus:border-[#ffd700] focus:ring-2 focus:ring-[#ffd700]/25 transition"
           />
@@ -157,28 +151,25 @@
             <p id="verifiedIdText" class="text-sm font-extrabold text-white">-</p>
           </div>
           <div class="text-right">
-            <p class="text-[11px] uppercase tracking-wider text-slate-400">Saldo Ticket</p>
+            <p class="text-[11px] uppercase tracking-wider text-slate-400">Ticket</p>
             <p id="saldoTicketText" class="text-xl font-extrabold text-[#ffd700]">0</p>
           </div>
         </div>
 
         <div class="space-y-2">
           <div class="flex items-center justify-between text-xs">
-            <label for="claimInput" class="font-semibold text-slate-200">Jumlah Klaim</label>
+            <label for="claimInput" class="font-semibold text-slate-200">Jumlah Klaim Ticket</label>
             <span class="text-[#ffd700] font-semibold">Auto-bulat ke tier</span>
           </div>
 
-          <div class="flex items-center gap-2">
-            <button id="minusBtn" type="button" class="w-11 h-11 rounded-xl bg-[#11224d] border border-[#d4af37]/40 text-[#ffd700] font-bold text-lg hover:bg-[#193270] cursor-pointer">−</button>
-            <input
-              type="number"
-              id="claimInput"
-              min="10"
-              step="1"
-              class="flex-1 min-w-0 h-11 text-center rounded-xl bg-[#040914] border border-[#d4af37]/70 text-white font-extrabold text-base focus:outline-none focus:border-[#ffd700]"
-            />
-            <button id="plusBtn" type="button" class="w-11 h-11 rounded-xl bg-[#11224d] border border-[#d4af37]/40 text-[#ffd700] font-bold text-lg hover:bg-[#193270] cursor-pointer">+</button>
-          </div>
+          <input
+            type="number"
+            id="claimInput"
+            min="10"
+            step="1"
+            placeholder="Masukkan jumlah Ticket"
+            class="w-full h-11 text-center rounded-xl bg-[#040914] border border-[#d4af37]/70 text-white font-extrabold text-base focus:outline-none focus:border-[#ffd700]"
+          />
 
           <div class="grid grid-cols-4 gap-1.5">
             <button type="button" data-tier="10" class="tier-btn py-1.5 rounded-lg bg-[#0d1d42] border border-white/10 text-xs font-bold hover:border-[#ffd700] hover:text-[#ffd700] transition cursor-pointer">10</button>
@@ -224,29 +215,13 @@
         <div id="historyList" class="space-y-2 max-h-40 overflow-y-auto pr-0.5"></div>
       </section>
 
-      <!-- Reward Tiers -->
+      <!-- Tier -->
       <section class="rounded-2xl bg-[#050c1c]/80 border border-white/10 p-3.5">
-        <div class="flex items-center justify-between mb-2.5">
-          <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#ffd700]">Tier Penukaran</span>
-          <span class="text-[10px] text-slate-400">Min. 10 Ticket / hari</span>
-        </div>
-        <div class="grid grid-cols-2 gap-2 text-xs">
-          <div class="flex items-center justify-between rounded-xl bg-[#0d1c3f] border border-white/5 px-3 py-2">
-            <span class="text-slate-300 font-medium">10 Ticket</span>
-            <span class="font-extrabold text-[#ffd700]">Rp5.000</span>
-          </div>
-          <div class="flex items-center justify-between rounded-xl bg-[#0d1c3f] border border-white/5 px-3 py-2">
-            <span class="text-slate-300 font-medium">15 Ticket</span>
-            <span class="font-extrabold text-[#ffd700]">Rp10.000</span>
-          </div>
-          <div class="flex items-center justify-between rounded-xl bg-[#0d1c3f] border border-white/5 px-3 py-2">
-            <span class="text-slate-300 font-medium">25 Ticket</span>
-            <span class="font-extrabold text-[#ffd700]">Rp20.000</span>
-          </div>
-          <div class="flex items-center justify-between rounded-xl bg-[#0d1c3f] border border-white/5 px-3 py-2">
-            <span class="text-slate-300 font-medium">50 Ticket</span>
-            <span class="font-extrabold text-[#ffd700]">Rp35.000</span>
-          </div>
+        <div class="grid grid-cols-4 gap-2 text-xs text-center font-bold">
+          <div class="rounded-xl bg-[#0d1c3f] border border-white/5 py-2 text-[#ffd700]">10</div>
+          <div class="rounded-xl bg-[#0d1c3f] border border-white/5 py-2 text-[#ffd700]">15</div>
+          <div class="rounded-xl bg-[#0d1c3f] border border-white/5 py-2 text-[#ffd700]">25</div>
+          <div class="rounded-xl bg-[#0d1c3f] border border-white/5 py-2 text-[#ffd700]">50</div>
         </div>
       </section>
 
@@ -275,8 +250,6 @@
     const verifiedIdText = document.getElementById("verifiedIdText");
     const saldoTicketText = document.getElementById("saldoTicketText");
     const claimInput = document.getElementById("claimInput");
-    const minusBtn = document.getElementById("minusBtn");
-    const plusBtn = document.getElementById("plusBtn");
     const roundedTicketText = document.getElementById("roundedTicketText");
     const bonusText = document.getElementById("bonusText");
     const roundingNote = document.getElementById("roundingNote");
@@ -432,7 +405,7 @@
       cekBtn.disabled = true;
       cekBtn.textContent = "...";
       resultBox.classList.remove("hidden");
-      resultBox.innerHTML = `<p class="text-slate-300 text-xs">Mengecek saldo <span class="text-white font-bold">${userId}</span>...</p>`;
+      resultBox.innerHTML = `<p class="text-slate-300 text-xs">sedang mengecek ticked</p>`;
 
       try {
         const data = await requestAppsScript({ action: "check", id: userId });
@@ -447,11 +420,11 @@
           const def = roundClaimTicket(currentSaldoTicket, currentSaldoTicket);
           claimInput.value = def.valid ? def.ticket : 10;
           updatePreview();
-          resultBox.innerHTML = `<p class="text-emerald-400 font-semibold text-xs">Saldo ditemukan. Lanjut ke Step 2 untuk klaim.</p>`;
+          resultBox.innerHTML = `<p class="text-emerald-400 font-semibold text-xs">Ticket ditemukan. Lanjut ke Step 2 untuk klaim.</p>`;
           setStep(2);
         } else {
           resultBox.innerHTML = `
-            <p class="text-[#ffd700] font-bold text-xs">Saldo Ticket 0 / Tidak Ditemukan</p>
+            <p class="text-[#ffd700] font-bold text-xs">Ticket 0 / Tidak Ditemukan</p>
             <p class="text-slate-300 text-xs mt-1">ID <span class="text-white font-semibold">${currentUserId}</span> belum memiliki Ticket aktif.</p>
           `;
         }
@@ -494,7 +467,7 @@
 
         resultBox.classList.remove("hidden");
         resultBox.innerHTML = `
-          <p class="text-emerald-400 font-extrabold text-xs">Klaim Terkirim ke Lark!</p>
+          <p class="text-emerald-400 font-extrabold text-xs">Klaim Tercatat &amp; Terkirim ke Lark!</p>
           <p class="text-slate-200 text-xs mt-1">
             <span class="font-bold text-white">${currentUserId}</span> • <span class="text-[#ffd700] font-bold">${calc.ticket} Ticket</span> (${fmtRp(calc.bonus)})
           </p>
@@ -514,14 +487,6 @@
     claimInput.addEventListener("blur", () => {
       const calc = roundClaimTicket(claimInput.value, currentSaldoTicket);
       if (calc.valid) claimInput.value = calc.ticket;
-      updatePreview();
-    });
-    minusBtn.addEventListener("click", () => {
-      claimInput.value = Math.max(10, (Math.floor(Number(claimInput.value)) || 10) - 5);
-      updatePreview();
-    });
-    plusBtn.addEventListener("click", () => {
-      claimInput.value = Math.min(currentSaldoTicket || 50, (Math.floor(Number(claimInput.value)) || 0) + 5);
       updatePreview();
     });
     document.querySelectorAll(".tier-btn").forEach((b) => {
