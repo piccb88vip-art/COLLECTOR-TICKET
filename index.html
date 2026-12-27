@@ -13,9 +13,7 @@
       --gold: #ffd700;
       --gold-dim: #d4af37;
       --navy-950: #060d1f;
-      --navy-900: #0b1630;
     }
-
     body {
       font-family: 'Plus Jakarta Sans', sans-serif;
       background-color: var(--navy-950);
@@ -25,36 +23,17 @@
         radial-gradient(circle at 90% 25%, rgba(225, 29, 72, 0.12), transparent 35%);
       overflow-x: hidden;
     }
-
     .bg-grid {
       background-size: 28px 28px;
       background-image:
         linear-gradient(to right, rgba(255, 215, 0, 0.04) 1px, transparent 1px),
         linear-gradient(to bottom, rgba(255, 215, 0, 0.04) 1px, transparent 1px);
     }
-
-    @keyframes sweep {
-      0% { transform: translateX(-140%) skewX(-22deg); }
-      100% { transform: translateX(260%) skewX(-22deg); }
-    }
-    .shine-layer::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      width: 38%;
-      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.22), transparent);
-      animation: sweep 5s ease-in-out infinite;
-      pointer-events: none;
-    }
-
     @keyframes popIn {
       from { opacity: 0; transform: translateY(8px) scale(0.99); }
       to { opacity: 1; transform: translateY(0) scale(1); }
     }
-    .pop-in {
-      animation: popIn 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-    }
-
+    .pop-in { animation: popIn 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
     .gold-border-glow {
       box-shadow:
         0 0 0 1px rgba(212, 175, 55, 0.45),
@@ -65,11 +44,9 @@
 </head>
 <body class="min-h-screen w-full text-white bg-grid flex flex-col items-center justify-center p-4 sm:p-6">
 
-  <!-- Main Card -->
   <main class="w-full max-w-[460px] rounded-3xl bg-gradient-to-b from-[#112352]/95 via-[#0c1938]/95 to-[#071024]/98 backdrop-blur-xl gold-border-glow overflow-hidden">
 
-    <!-- Hero Banner -->
-    <div class="relative overflow-hidden shine-layer border-b border-[#d4af37]/60">
+    <div class="relative overflow-hidden border-b border-[#d4af37]/60">
       <img
         src="https://plcl.me/images/2ZfdP.png"
         alt="Clickbet88 Collector Ticket"
@@ -88,7 +65,6 @@
 
     <div class="p-4 sm:p-5 space-y-4">
 
-      <!-- Info Reset di dalam kartu -->
       <div class="flex items-center justify-between rounded-2xl bg-[#050c1c] border border-[#d4af37]/30 px-3.5 py-2 text-[11px]">
         <span class="inline-flex items-center gap-2 font-semibold text-slate-200">
           <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
@@ -101,20 +77,11 @@
 
       <!-- Stepper -->
       <div class="grid grid-cols-2 gap-2 p-1 rounded-2xl bg-[#050b18] border border-white/10">
-        <button
-          id="step1Tab"
-          type="button"
-          class="flex items-center justify-center gap-2 py-2 px-3 rounded-xl text-xs font-bold bg-gradient-to-r from-[#ffd700] to-[#d4af37] text-[#071024] shadow transition"
-        >
+        <button id="step1Tab" type="button" class="flex items-center justify-center gap-2 py-2 px-3 rounded-xl text-xs font-bold bg-gradient-to-r from-[#ffd700] to-[#d4af37] text-[#071024] shadow transition">
           <span class="w-5 h-5 rounded-full bg-[#071024]/15 flex items-center justify-center text-[11px]">1</span>
           Cek Ticket
         </button>
-        <button
-          id="step2Tab"
-          type="button"
-          disabled
-          class="flex items-center justify-center gap-2 py-2 px-3 rounded-xl text-xs font-bold text-slate-400 cursor-not-allowed transition"
-        >
+        <button id="step2Tab" type="button" disabled class="flex items-center justify-center gap-2 py-2 px-3 rounded-xl text-xs font-bold text-slate-400 cursor-not-allowed transition">
           <span class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[11px]">2</span>
           Klaim Ticket
         </button>
@@ -123,7 +90,7 @@
       <!-- STEP 1 -->
       <section id="step1Panel" class="pop-in space-y-3">
         <label for="userInput" class="block text-xs font-semibold text-slate-300">
-          Masukkan User ID untuk cek saldo COLLECTOR TICKET
+          Masukkan Username / ID untuk cek saldo COLLECTOR TICKET
         </label>
         <div class="flex gap-2">
           <input
@@ -131,13 +98,9 @@
             id="userInput"
             placeholder="Masukkan Username / ID"
             autocomplete="off"
-            class="flex-1 min-w-0 px-3.5 py-3 rounded-xl bg-[#050c1c] border border-[#d4af37]/60 text-white placeholder-slate-500 text-sm font-medium focus:outline-none focus:border-[#ffd700] focus:ring-2 focus:ring-[#ffd700]/25 transition"
+            class="flex-1 min-w-0 px-3.5 py-3 rounded-xl bg-[#050c1c] border border-[#d4af37]/60 text-white placeholder-slate-500 text-sm font-medium focus:outline-none focus:border-[#ffd700]"
           />
-          <button
-            id="cekBtn"
-            type="button"
-            class="px-5 py-3 rounded-xl bg-gradient-to-b from-[#ffe45e] via-[#ffd700] to-[#c99e1c] text-[#071024] font-extrabold text-sm hover:brightness-110 active:scale-95 transition cursor-pointer shrink-0 shadow-lg shadow-[#ffd700]/15"
-          >
+          <button id="cekBtn" type="button" class="px-5 py-3 rounded-xl bg-gradient-to-b from-[#ffe45e] via-[#ffd700] to-[#c99e1c] text-[#071024] font-extrabold text-sm hover:brightness-110 active:scale-95 transition cursor-pointer shrink-0">
             Cek
           </button>
         </div>
@@ -147,7 +110,7 @@
       <section id="step2Panel" class="hidden pop-in rounded-2xl bg-[#060e21]/90 border border-[#d4af37]/50 p-4 space-y-3.5">
         <div class="flex items-center justify-between pb-3 border-b border-white/10">
           <div>
-            <p class="text-[11px] uppercase tracking-wider text-slate-400">User ID</p>
+            <p class="text-[11px] uppercase tracking-wider text-slate-400">Username</p>
             <p id="verifiedIdText" class="text-sm font-extrabold text-white">-</p>
           </div>
           <div class="text-right">
@@ -157,38 +120,33 @@
         </div>
 
         <div class="space-y-2">
-          <div class="flex items-center justify-between text-xs">
-            <label for="claimInput" class="font-semibold text-slate-200">Jumlah Klaim Ticket</label>
-            <span class="text-[#ffd700] font-semibold">Auto-bulat ke tier</span>
-          </div>
-
-          <input
-            type="number"
-            id="claimInput"
-            min="10"
-            step="1"
-            placeholder="Masukkan jumlah Ticket"
-            class="w-full h-11 text-center rounded-xl bg-[#040914] border border-[#d4af37]/70 text-white font-extrabold text-base focus:outline-none focus:border-[#ffd700]"
-          />
-
-          <div class="grid grid-cols-4 gap-1.5">
-            <button type="button" data-tier="10" class="tier-btn py-1.5 rounded-lg bg-[#0d1d42] border border-white/10 text-xs font-bold hover:border-[#ffd700] hover:text-[#ffd700] transition cursor-pointer">10</button>
-            <button type="button" data-tier="15" class="tier-btn py-1.5 rounded-lg bg-[#0d1d42] border border-white/10 text-xs font-bold hover:border-[#ffd700] hover:text-[#ffd700] transition cursor-pointer">15</button>
-            <button type="button" data-tier="25" class="tier-btn py-1.5 rounded-lg bg-[#0d1d42] border border-white/10 text-xs font-bold hover:border-[#ffd700] hover:text-[#ffd700] transition cursor-pointer">25</button>
-            <button type="button" data-tier="50" class="tier-btn py-1.5 rounded-lg bg-[#0d1d42] border border-white/10 text-xs font-bold hover:border-[#ffd700] hover:text-[#ffd700] transition cursor-pointer">50</button>
-          </div>
+          <label for="claimSelect" class="block text-xs font-semibold text-slate-200">
+            Pilih Paket Tukar Collector Ticket
+          </label>
+          <select
+            id="claimSelect"
+            class="w-full h-11 px-3 rounded-xl bg-[#040914] border border-[#d4af37]/70 text-white font-bold text-sm focus:outline-none focus:border-[#ffd700]"
+          >
+            <option value="10">TUKAR 10 COLLECTOR TICKET</option>
+            <option value="15">TUKAR 15 COLLECTOR TICKET</option>
+            <option value="25">TUKAR 25 COLLECTOR TICKET</option>
+            <option value="50">TUKAR 50 COLLECTOR TICKET</option>
+            <option value="100">TUKAR 100 COLLECTOR TICKET</option>
+            <option value="200">TUKAR 200 COLLECTOR TICKET</option>
+            <option value="350">TUKAR 350 COLLECTOR TICKET</option>
+          </select>
         </div>
 
         <div class="rounded-xl bg-[#0b1836] border border-white/10 p-3 text-xs space-y-1.5">
           <div class="flex justify-between">
-            <span class="text-slate-400">Hasil Pembulatan</span>
-            <span id="roundedTicketText" class="font-bold text-[#ffd700]">0 Ticket</span>
+            <span class="text-slate-400">Ticket Diklaim</span>
+            <span id="selectedTicketText" class="font-bold text-[#ffd700]">10 Ticket</span>
           </div>
           <div class="flex justify-between">
-            <span class="text-slate-400">Estimasi Bonus</span>
-            <span id="bonusText" class="font-extrabold text-emerald-400">Rp0</span>
+            <span class="text-slate-400">Nominal Bonus</span>
+            <span id="bonusText" class="font-extrabold text-emerald-400">Rp5.000</span>
           </div>
-          <p id="roundingNote" class="text-[11px] text-slate-400 pt-1 border-t border-white/5"></p>
+          <p id="eligibilityNote" class="text-[11px] text-slate-400 pt-1 border-t border-white/5"></p>
         </div>
 
         <div class="flex gap-2">
@@ -204,24 +162,25 @@
       <!-- Result Box -->
       <div id="resultBox" class="hidden pop-in rounded-2xl bg-[#050c1c] border border-[#d4af37]/40 p-3.5 text-center text-sm"></div>
 
-      <!-- Riwayat Klaim Lokal (localStorage) -->
+      <!-- Riwayat Klaim Lokal -->
       <section id="historySection" class="hidden rounded-2xl bg-[#050c1c]/85 border border-white/10 p-3.5 space-y-2.5">
         <div class="flex items-center justify-between">
           <span class="text-[11px] font-extrabold uppercase tracking-wider text-slate-300">Riwayat Klaim Terakhir</span>
-          <button id="clearHistoryBtn" type="button" class="text-[10px] font-semibold text-rose-400 hover:text-rose-300 cursor-pointer">
-            Hapus
-          </button>
+          <button id="clearHistoryBtn" type="button" class="text-[10px] font-semibold text-rose-400 hover:text-rose-300 cursor-pointer">Hapus</button>
         </div>
         <div id="historyList" class="space-y-2 max-h-40 overflow-y-auto pr-0.5"></div>
       </section>
 
       <!-- Tier -->
       <section class="rounded-2xl bg-[#050c1c]/80 border border-white/10 p-3.5">
-        <div class="grid grid-cols-4 gap-2 text-xs text-center font-bold">
-          <div class="rounded-xl bg-[#0d1c3f] border border-white/5 py-2 text-[#ffd700]">10</div>
-          <div class="rounded-xl bg-[#0d1c3f] border border-white/5 py-2 text-[#ffd700]">15</div>
-          <div class="rounded-xl bg-[#0d1c3f] border border-white/5 py-2 text-[#ffd700]">25</div>
-          <div class="rounded-xl bg-[#0d1c3f] border border-white/5 py-2 text-[#ffd700]">50</div>
+        <div class="grid grid-cols-4 sm:grid-cols-7 gap-1.5 text-[11px] text-center font-bold">
+          <div class="rounded-lg bg-[#0d1c3f] border border-white/5 py-1.5 text-[#ffd700]">10</div>
+          <div class="rounded-lg bg-[#0d1c3f] border border-white/5 py-1.5 text-[#ffd700]">15</div>
+          <div class="rounded-lg bg-[#0d1c3f] border border-white/5 py-1.5 text-[#ffd700]">25</div>
+          <div class="rounded-lg bg-[#0d1c3f] border border-white/5 py-1.5 text-[#ffd700]">50</div>
+          <div class="rounded-lg bg-[#0d1c3f] border border-white/5 py-1.5 text-[#ffd700]">100</div>
+          <div class="rounded-lg bg-[#0d1c3f] border border-white/5 py-1.5 text-[#ffd700]">200</div>
+          <div class="rounded-lg bg-[#0d1c3f] border border-white/5 py-1.5 text-[#ffd700]">350</div>
         </div>
       </section>
 
@@ -230,14 +189,17 @@
 
   <script>
     const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwEYrpObEaFrVoPmk6nU_ectTUSU20KsM27X7vO3iDd0Qv4g-Umw7KroUD3Ituak-RwEA/exec";
-    const HISTORY_KEY = "cb88_collector_ticket_history_v1";
+    const HISTORY_KEY = "cb88_collector_ticket_history_v2";
 
-    const TIERS = [
-      { ticket: 10, bonus: 5000 },
-      { ticket: 15, bonus: 10000 },
-      { ticket: 25, bonus: 20000 },
-      { ticket: 50, bonus: 35000 }
-    ];
+    const TIER_BONUS = {
+      10: 5000,
+      15: 10000,
+      25: 20000,
+      50: 35000,
+      100: 75000,
+      200: 160000,
+      350: 300000
+    };
 
     const step1Tab = document.getElementById("step1Tab");
     const step2Tab = document.getElementById("step2Tab");
@@ -249,10 +211,10 @@
 
     const verifiedIdText = document.getElementById("verifiedIdText");
     const saldoTicketText = document.getElementById("saldoTicketText");
-    const claimInput = document.getElementById("claimInput");
-    const roundedTicketText = document.getElementById("roundedTicketText");
+    const claimSelect = document.getElementById("claimSelect");
+    const selectedTicketText = document.getElementById("selectedTicketText");
     const bonusText = document.getElementById("bonusText");
-    const roundingNote = document.getElementById("roundingNote");
+    const eligibilityNote = document.getElementById("eligibilityNote");
     const backBtn = document.getElementById("backBtn");
     const claimBtn = document.getElementById("claimBtn");
 
@@ -265,22 +227,9 @@
 
     const fmtRp = (n) => "Rp" + Number(n || 0).toLocaleString("id-ID");
 
-    function getWaktuWIB() {
-      return new Date().toLocaleString("id-ID", {
-        timeZone: "Asia/Jakarta",
-        day: "2-digit",
-        month: "short",
-        hour: "2-digit",
-        minute: "2-digit"
-      }) + " WIB";
-    }
-
     function loadHistory() {
-      try {
-        return JSON.parse(localStorage.getItem(HISTORY_KEY)) || [];
-      } catch {
-        return [];
-      }
+      try { return JSON.parse(localStorage.getItem(HISTORY_KEY)) || []; }
+      catch { return []; }
     }
 
     function saveHistoryItem(item) {
@@ -297,12 +246,11 @@
         historyList.innerHTML = "";
         return;
       }
-
       historySection.classList.remove("hidden");
       historyList.innerHTML = items.map((item) => `
         <div class="flex items-center justify-between gap-2 rounded-xl bg-[#0d1c3f]/80 border border-white/5 px-3 py-2 text-xs">
           <div class="min-w-0">
-            <p class="font-bold text-white truncate">${item.id} <span class="text-[#ffd700]">• ${item.ticket} Ticket</span></p>
+            <p class="font-bold text-white truncate">${item.id} <span class="text-[#ffd700]">• ${item.ticket} Ticket (ROW ${item.row})</span></p>
             <p class="text-[10px] text-slate-400">${item.time}</p>
           </div>
           <div class="text-right shrink-0">
@@ -325,57 +273,26 @@
         .catch(() => new Promise((resolve, reject) => {
           const cbName = "cb_" + Math.random().toString(36).slice(2);
           const script = document.createElement("script");
-          const timer = setTimeout(() => {
-            cleanup();
-            reject(new Error("Timeout"));
-          }, 10000);
-
-          function cleanup() {
-            clearTimeout(timer);
-            delete window[cbName];
-            script.remove();
-          }
-
-          window[cbName] = (data) => {
-            cleanup();
-            resolve(data);
-          };
-
+          const timer = setTimeout(() => { cleanup(); reject(new Error("Timeout")); }, 10000);
+          function cleanup() { clearTimeout(timer); delete window[cbName]; script.remove(); }
+          window[cbName] = (data) => { cleanup(); resolve(data); };
           script.src = `${url}&callback=${cbName}`;
-          script.onerror = () => {
-            cleanup();
-            reject(new Error("JSONP failed"));
-          };
+          script.onerror = () => { cleanup(); reject(new Error("JSONP failed")); };
           document.body.appendChild(script);
         }));
     }
 
-    function roundClaimTicket(rawValue, maxSaldo) {
-      const val = Math.floor(Number(rawValue) || 0);
-      if (val < 10 || maxSaldo < 10) {
-        return { valid: false, ticket: 0, bonus: 0, reason: "Minimal klaim 10 Ticket." };
-      }
-      const capped = Math.min(val, maxSaldo);
-      let chosen = null;
-      for (const t of TIERS) {
-        if (capped >= t.ticket) chosen = t;
-      }
-      if (!chosen) {
-        return { valid: false, ticket: 0, bonus: 0, reason: "Saldo belum mencukupi tier minimal." };
-      }
-      const reason = chosen.ticket !== val
-        ? `Dibulatkan dari ${val} → ${chosen.ticket} Ticket (sesuai tier & saldo).`
-        : `Sesuai tier valid (${chosen.ticket} Ticket).`;
-      return { valid: true, ticket: chosen.ticket, bonus: chosen.bonus, reason };
-    }
-
     function updatePreview() {
-      const calc = roundClaimTicket(claimInput.value, currentSaldoTicket);
-      roundedTicketText.textContent = `${calc.ticket} Ticket`;
-      bonusText.textContent = fmtRp(calc.bonus);
-      roundingNote.textContent = calc.reason;
-      claimBtn.disabled = !calc.valid;
-      claimBtn.classList.toggle("opacity-50", !calc.valid);
+      const ticket = Number(claimSelect.value) || 10;
+      const bonus = TIER_BONUS[ticket] || 0;
+      const ok = currentSaldoTicket >= ticket;
+      selectedTicketText.textContent = `${ticket} Ticket`;
+      bonusText.textContent = fmtRp(bonus);
+      eligibilityNote.textContent = ok
+        ? `Saldo mencukupi untuk TUKAR ${ticket} COLLECTOR TICKET.`
+        : `Saldo Ticket (${currentSaldoTicket}) belum mencukupi untuk ${ticket} Ticket.`;
+      claimBtn.disabled = !ok;
+      claimBtn.classList.toggle("opacity-50", !ok);
     }
 
     function setStep(step) {
@@ -398,10 +315,9 @@
       const userId = userInput.value.trim();
       if (!userId) {
         resultBox.classList.remove("hidden");
-        resultBox.innerHTML = `<p class="text-rose-400 font-semibold text-xs">Masukkan User ID terlebih dahulu.</p>`;
+        resultBox.innerHTML = `<p class="text-rose-400 font-semibold text-xs">Masukkan Username / ID terlebih dahulu.</p>`;
         return;
       }
-
       cekBtn.disabled = true;
       cekBtn.textContent = "...";
       resultBox.classList.remove("hidden");
@@ -414,25 +330,26 @@
         currentUserId = data.id || userId;
         currentSaldoTicket = Math.floor(Number(data.ticket) || 0);
 
-        if (data.found && currentSaldoTicket > 0) {
+        if (data.found && currentSaldoTicket >= 10) {
           verifiedIdText.textContent = currentUserId;
           saldoTicketText.textContent = `${currentSaldoTicket} Ticket`;
-          const def = roundClaimTicket(currentSaldoTicket, currentSaldoTicket);
-          claimInput.value = def.valid ? def.ticket : 10;
+
+          // Pilih tier tertinggi yang masih terjangkau saldo
+          const tiers = [350, 200, 100, 50, 25, 15, 10];
+          const best = tiers.find((t) => currentSaldoTicket >= t) || 10;
+          claimSelect.value = String(best);
           updatePreview();
-          resultBox.innerHTML = `<p class="text-emerald-400 font-semibold text-xs">Ticket ditemukan. Lanjut ke Step 2 untuk klaim.</p>`;
+
+          resultBox.innerHTML = `<p class="text-emerald-400 font-semibold text-xs">Ticket ditemukan. Pilih paket klaim di Step 2.</p>`;
           setStep(2);
         } else {
           resultBox.innerHTML = `
-            <p class="text-[#ffd700] font-bold text-xs">Ticket 0 / Tidak Ditemukan</p>
-            <p class="text-slate-300 text-xs mt-1">ID <span class="text-white font-semibold">${currentUserId}</span> belum memiliki Ticket aktif.</p>
+            <p class="text-[#ffd700] font-bold text-xs">Ticket Belum Mencukupi / Tidak Ditemukan</p>
+            <p class="text-slate-300 text-xs mt-1">ID <span class="text-white font-semibold">${currentUserId}</span> memiliki ${currentSaldoTicket} Ticket (min. 10 Ticket).</p>
           `;
         }
       } catch (err) {
-        resultBox.innerHTML = `
-          <p class="text-rose-400 font-bold text-xs">Gagal membaca data COLLECTOR TICKET</p>
-          <p class="text-slate-400 text-[11px] mt-1">Periksa izin Web App (Anyone) atau coba tes URL /exec langsung di browser.</p>
-        `;
+        resultBox.innerHTML = `<p class="text-rose-400 font-bold text-xs">Gagal membaca data COLLECTOR TICKET</p>`;
       } finally {
         cekBtn.disabled = false;
         cekBtn.textContent = "Cek";
@@ -440,36 +357,25 @@
     }
 
     async function handleClaim() {
-      const calc = roundClaimTicket(claimInput.value, currentSaldoTicket);
-      if (!calc.valid) return updatePreview();
+      const ticket = Number(claimSelect.value) || 0;
+      const bonus = TIER_BONUS[ticket] || 0;
+      if (currentSaldoTicket < ticket) return updatePreview();
 
-      claimInput.value = calc.ticket;
-      updatePreview();
       claimBtn.disabled = true;
       claimBtn.textContent = "Mengirim...";
 
       try {
-        const data = await requestAppsScript({
-          action: "claim",
-          id: currentUserId,
-          ticket: calc.ticket,
-          bonus: calc.bonus
-        });
+        const data = await requestAppsScript({ action: "claim", id: currentUserId, ticket, bonus });
         if (!data || !data.ok) throw new Error(data?.error || "Gagal klaim");
 
-        saveHistoryItem({
-          id: currentUserId,
-          ticket: calc.ticket,
-          bonus: calc.bonus,
-          status: "Terkirim",
-          time: getWaktuWIB()
-        });
+        const timeLabel = new Date().toLocaleString("id-ID", { timeZone: "Asia/Jakarta", day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" }) + " WIB";
+        saveHistoryItem({ id: currentUserId, ticket, bonus, row: data.row, status: data.status || "BERHASIL SEND", time: timeLabel });
 
         resultBox.classList.remove("hidden");
         resultBox.innerHTML = `
-          <p class="text-emerald-400 font-extrabold text-xs">Klaim Tercatat &amp; Terkirim ke Lark!</p>
+          <p class="text-emerald-400 font-extrabold text-xs">${data.status || "BERHASIL SEND"}</p>
           <p class="text-slate-200 text-xs mt-1">
-            <span class="font-bold text-white">${currentUserId}</span> • <span class="text-[#ffd700] font-bold">${calc.ticket} Ticket</span> (${fmtRp(calc.bonus)})
+            <span class="font-bold text-white">${currentUserId}</span> • <span class="text-[#ffd700] font-bold">${ticket} Ticket</span> (${fmtRp(bonus)}) • <span class="text-sky-300 font-bold">ROW ${data.row}</span>
           </p>
         `;
       } catch (err) {
@@ -483,15 +389,7 @@
 
     cekBtn.addEventListener("click", handleCek);
     userInput.addEventListener("keydown", (e) => { if (e.key === "Enter") handleCek(); });
-    claimInput.addEventListener("input", updatePreview);
-    claimInput.addEventListener("blur", () => {
-      const calc = roundClaimTicket(claimInput.value, currentSaldoTicket);
-      if (calc.valid) claimInput.value = calc.ticket;
-      updatePreview();
-    });
-    document.querySelectorAll(".tier-btn").forEach((b) => {
-      b.addEventListener("click", () => { claimInput.value = b.dataset.tier; updatePreview(); });
-    });
+    claimSelect.addEventListener("change", updatePreview);
     backBtn.addEventListener("click", () => {
       currentUserId = "";
       currentSaldoTicket = 0;
