@@ -3,405 +3,482 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>COLLECTOR TICKET — Clickbet88 Official</title>
+  <title>CLICKBET88 - TICKET COLLECTOR</title>
+  <!-- Load Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Inter Font -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <style>
-    :root {
-      --gold: #ffd700;
-      --gold-dim: #d4af37;
-      --navy-950: #060d1f;
-    }
     body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      background-color: var(--navy-950);
+      font-family: 'Inter', sans-serif;
+      background-color: #0b1630;
       background-image:
-        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(0, 72, 255, 0.35), transparent 65%),
-        radial-gradient(circle at 12% 85%, rgba(255, 215, 0, 0.14), transparent 40%),
-        radial-gradient(circle at 90% 25%, rgba(225, 29, 72, 0.12), transparent 35%);
-      overflow-x: hidden;
+        radial-gradient(circle at 18% 10%, rgba(29, 78, 216, 0.25), transparent 42%),
+        radial-gradient(circle at 82% 88%, rgba(212, 175, 55, 0.16), transparent 48%),
+        linear-gradient(180deg, #0b1630 0%, #071026 100%);
     }
-    .bg-grid {
-      background-size: 28px 28px;
-      background-image:
-        linear-gradient(to right, rgba(255, 215, 0, 0.04) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255, 215, 0, 0.04) 1px, transparent 1px);
+
+    .metallic-card {
+      background: linear-gradient(165deg, #102046 0%, #0b1630 58%, #071026 100%);
+      box-shadow:
+        0 18px 45px rgba(0, 0, 0, 0.7),
+        inset 0 1px 0 rgba(255, 215, 0, 0.35);
     }
-    @keyframes popIn {
-      from { opacity: 0; transform: translateY(8px) scale(0.99); }
+
+    .text-gold-gradient {
+      background: linear-gradient(180deg, #fff3a1 0%, #ffd700 45%, #d4af37 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .btn-red-gold {
+      background: linear-gradient(180deg, #ef4444 0%, #dc2626 50%, #991b1b 100%);
+      border: 1.5px solid #ffd700;
+      box-shadow: 0 4px 14px rgba(220, 38, 38, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    }
+    .btn-red-gold:hover {
+      filter: brightness(1.08);
+    }
+
+    .btn-gold-metal {
+      background: linear-gradient(180deg, #ffe066 0%, #f59e0b 55%, #b45309 100%);
+      border: 1.5px solid #fff3a1;
+      box-shadow: 0 4px 14px rgba(245, 158, 11, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+    }
+    .btn-gold-metal:hover {
+      filter: brightness(1.06);
+    }
+
+    @keyframes shine {
+      0% { transform: translateX(-130%) skewX(-20deg); }
+      100% { transform: translateX(230%) skewX(-20deg); }
+    }
+    .shine-effect {
+      position: relative;
+      overflow: hidden;
+    }
+    .shine-effect::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      width: 45%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.22), transparent);
+      animation: shine 4s infinite;
+      pointer-events: none;
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(-6px) scale(0.98); }
       to { opacity: 1; transform: translateY(0) scale(1); }
     }
-    .pop-in { animation: popIn 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
-    .gold-border-glow {
-      box-shadow:
-        0 0 0 1px rgba(212, 175, 55, 0.45),
-        0 20px 60px rgba(0, 0, 0, 0.72),
-        0 0 40px rgba(0, 68, 255, 0.22);
+    .animate-fade-slide {
+      animation: fadeSlide 0.22s ease-out forwards;
     }
   </style>
 </head>
-<body class="min-h-screen w-full text-white bg-grid flex flex-col items-center justify-center p-4 sm:p-6">
+<body class="min-h-screen w-full text-white flex items-center justify-center p-3 sm:p-5">
 
-  <main class="w-full max-w-[460px] rounded-3xl bg-gradient-to-b from-[#112352]/95 via-[#0c1938]/95 to-[#071024]/98 backdrop-blur-xl gold-border-glow overflow-hidden">
+  <!-- Main Compact Container -->
+  <main class="w-full max-w-[440px] rounded-2xl border-2 border-[#d4af37] metallic-card overflow-hidden">
 
-    <div class="relative overflow-hidden border-b border-[#d4af37]/60">
+    <!-- 1. Top Visual Banner -->
+    <div class="relative w-full bg-[#071026] border-b-2 border-[#d4af37]">
       <img
-        src="https://plcl.me/images/2ZfdP.png"
-        alt="Clickbet88 Collector Ticket"
-        class="w-full h-44 sm:h-48 object-cover block"
+        src="http://plcl.me/images/2ZfdP.png"
+        alt="CLICKBET88 Ticket Collector Banner"
+        onerror="this.onerror=null; this.src='https://placehold.co/880x320/0a1736/ffd700?text=CLICKBET88+%E2%80%A2+TICKET+COLLECTOR';"
+        class="w-full h-auto block object-cover"
       />
-      <div class="absolute inset-0 bg-gradient-to-t from-[#071024] via-transparent to-transparent"></div>
-      <div class="absolute bottom-3 left-4 right-4">
-        <span class="inline-block text-[10px] font-bold uppercase tracking-widest px-2 py-0.5 rounded bg-[#ffd700] text-[#071024] mb-1">
-          Official Event
-        </span>
-        <h1 class="text-lg sm:text-xl font-extrabold tracking-tight text-white drop-shadow">
-          COLLECTOR <span class="text-[#ffd700]">TICKET</span>
-        </h1>
+      <div class="bg-gradient-to-r from-[#7f1d1d] via-[#b91c1c] to-[#7f1d1d] border-t border-[#ffd700]/60 py-1.5 px-3 text-center">
+        <p class="text-[11px] font-extrabold tracking-wide uppercase text-[#ffd700] drop-shadow">
+          &#9733; 1 Ticket Deposit minimal 25rb | Reset Data Setiap Bulan &#9733;
+        </p>
       </div>
     </div>
 
+    <!-- Card Body -->
     <div class="p-4 sm:p-5 space-y-4">
 
-      <div class="flex items-center justify-between rounded-2xl bg-[#050c1c] border border-[#d4af37]/30 px-3.5 py-2 text-[11px]">
-        <span class="inline-flex items-center gap-2 font-semibold text-slate-200">
-          <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
-          COLLECTOR TICKET LIVE
-        </span>
-        <span class="font-semibold tracking-wider text-[#ffd700] uppercase">
-          TICKET DI RESET SETIAP HARI SENIN
-        </span>
-      </div>
+      <!-- 2. Header Promo -->
+      <header class="text-center">
+        <h1 class="text-xl sm:text-2xl font-black tracking-tight text-gold-gradient uppercase drop-shadow">
+          TICKET COLLECTOR
+        </h1>
+        <p class="mt-0.5 text-xs font-medium text-slate-300">
+          Klaim harian &amp; kapanpun sebelum reset bulanan
+        </p>
+      </header>
 
-      <!-- Stepper -->
-      <div class="grid grid-cols-2 gap-2 p-1 rounded-2xl bg-[#050b18] border border-white/10">
-        <button id="step1Tab" type="button" class="flex items-center justify-center gap-2 py-2 px-3 rounded-xl text-xs font-bold bg-gradient-to-r from-[#ffd700] to-[#d4af37] text-[#071024] shadow transition">
-          <span class="w-5 h-5 rounded-full bg-[#071024]/15 flex items-center justify-center text-[11px]">1</span>
-          Cek Ticket
-        </button>
-        <button id="step2Tab" type="button" disabled class="flex items-center justify-center gap-2 py-2 px-3 rounded-xl text-xs font-bold text-slate-400 cursor-not-allowed transition">
-          <span class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[11px]">2</span>
-          Klaim Ticket
-        </button>
-      </div>
-
-      <!-- STEP 1 -->
-      <section id="step1Panel" class="pop-in space-y-3">
-        <label for="userInput" class="block text-xs font-semibold text-slate-300">
-          Masukkan Username / ID untuk cek saldo COLLECTOR TICKET
-        </label>
+      <!-- 3. Form Cek Ticket (Tanpa label atas, placeholder singkat) -->
+      <section aria-label="Cek Ticket" class="rounded-xl bg-[#060e22]/90 border border-[#d4af37]/50 p-3 shadow-inner">
         <div class="flex gap-2">
           <input
             type="text"
             id="userInput"
-            placeholder="Masukkan Username / ID"
+            placeholder="User ID Anda..."
             autocomplete="off"
-            class="flex-1 min-w-0 px-3.5 py-3 rounded-xl bg-[#050c1c] border border-[#d4af37]/60 text-white placeholder-slate-500 text-sm font-medium focus:outline-none focus:border-[#ffd700]"
+            class="flex-1 min-w-0 px-3.5 py-2.5 rounded-xl bg-[#0c1a3d] border border-[#d4af37]/70 text-white placeholder-slate-400 text-xs sm:text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#ffd700] transition"
           />
-          <button id="cekBtn" type="button" class="px-5 py-3 rounded-xl bg-gradient-to-b from-[#ffe45e] via-[#ffd700] to-[#c99e1c] text-[#071024] font-extrabold text-sm hover:brightness-110 active:scale-95 transition cursor-pointer shrink-0">
+          <button
+            id="cekBtn"
+            type="button"
+            class="btn-gold-metal shine-effect px-5 py-2.5 rounded-xl text-[#0b1630] font-black text-xs sm:text-sm uppercase tracking-wide active:scale-95 transition cursor-pointer shrink-0"
+          >
             Cek
           </button>
         </div>
-      </section>
 
-      <!-- STEP 2 -->
-      <section id="step2Panel" class="hidden pop-in rounded-2xl bg-[#060e21]/90 border border-[#d4af37]/50 p-4 space-y-3.5">
-        <div class="flex items-center justify-between pb-3 border-b border-white/10">
-          <div>
-            <p class="text-[11px] uppercase tracking-wider text-slate-400">Username</p>
-            <p id="verifiedIdText" class="text-sm font-extrabold text-white">-</p>
-          </div>
-          <div class="text-right">
-            <p class="text-[11px] uppercase tracking-wider text-slate-400">Ticket</p>
-            <p id="saldoTicketText" class="text-xl font-extrabold text-[#ffd700]">0</p>
-          </div>
-        </div>
-
-        <div class="space-y-2">
-          <label for="claimSelect" class="block text-xs font-semibold text-slate-200">
-            Pilih Paket Tukar Collector Ticket
-          </label>
-          <select
-            id="claimSelect"
-            class="w-full h-11 px-3 rounded-xl bg-[#040914] border border-[#d4af37]/70 text-white font-bold text-sm focus:outline-none focus:border-[#ffd700]"
-          >
-            <option value="10">TUKAR 10 COLLECTOR TICKET</option>
-            <option value="15">TUKAR 15 COLLECTOR TICKET</option>
-            <option value="25">TUKAR 25 COLLECTOR TICKET</option>
-            <option value="50">TUKAR 50 COLLECTOR TICKET</option>
-            <option value="100">TUKAR 100 COLLECTOR TICKET</option>
-            <option value="200">TUKAR 200 COLLECTOR TICKET</option>
-            <option value="350">TUKAR 350 COLLECTOR TICKET</option>
-          </select>
-        </div>
-
-        <div class="rounded-xl bg-[#0b1836] border border-white/10 p-3 text-xs space-y-1.5">
-          <div class="flex justify-between">
-            <span class="text-slate-400">Ticket Diklaim</span>
-            <span id="selectedTicketText" class="font-bold text-[#ffd700]">10 Ticket</span>
-          </div>
-          <div class="flex justify-between">
-            <span class="text-slate-400">Nominal Bonus</span>
-            <span id="bonusText" class="font-extrabold text-emerald-400">Rp5.000</span>
-          </div>
-          <p id="eligibilityNote" class="text-[11px] text-slate-400 pt-1 border-t border-white/5"></p>
-        </div>
-
-        <div class="flex gap-2">
-          <button id="backBtn" type="button" class="px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-xs font-bold text-slate-200 hover:bg-white/10 cursor-pointer">
-            Ganti ID
-          </button>
-          <button id="claimBtn" type="button" class="flex-1 py-3 rounded-xl bg-gradient-to-b from-[#ffe45e] via-[#ffd700] to-[#c99e1c] text-[#071024] font-extrabold text-sm hover:brightness-110 active:scale-95 transition cursor-pointer shadow-lg">
-            Kirim Klaim Ticket
-          </button>
+        <!-- Hasil Pencarian User -->
+        <div id="resultBox" role="status" aria-live="polite" class="hidden mt-3 pt-3 border-t border-[#d4af37]/30">
+          <!-- Diisi dinamis oleh JS -->
         </div>
       </section>
 
-      <!-- Result Box -->
-      <div id="resultBox" class="hidden pop-in rounded-2xl bg-[#050c1c] border border-[#d4af37]/40 p-3.5 text-center text-sm"></div>
+      <!-- 4. Tombol TNC PENUKARAN SALDO (Pop-Up Modal) -->
+      <div>
+        <button
+          id="btnTnc"
+          type="button"
+          class="w-full py-2.5 px-4 rounded-xl bg-[#0c1a3d] hover:bg-[#142859] border border-[#d4af37] text-[#ffd700] font-extrabold text-xs sm:text-sm uppercase tracking-wider flex items-center justify-center gap-2 shadow transition active:scale-[0.98] cursor-pointer"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 20 20">
+            <path fill-rule="evenodd" d="M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 6a1 1 0 011-1h6a1 1 0 110 2H7a1 1 0 01-1-1zm1 3a1 1 0 100 2h6a1 1 0 100-2H7z" clip-rule="evenodd" />
+          </svg>
+          <span>TNC PENUKARAN SALDO</span>
+        </button>
+      </div>
 
-      <!-- Riwayat Klaim Lokal -->
-      <section id="historySection" class="hidden rounded-2xl bg-[#050c1c]/85 border border-white/10 p-3.5 space-y-2.5">
-        <div class="flex items-center justify-between">
-          <span class="text-[11px] font-extrabold uppercase tracking-wider text-slate-300">Riwayat Klaim Terakhir</span>
-          <button id="clearHistoryBtn" type="button" class="text-[10px] font-semibold text-rose-400 hover:text-rose-300 cursor-pointer">Hapus</button>
-        </div>
-        <div id="historyList" class="space-y-2 max-h-40 overflow-y-auto pr-0.5"></div>
+      <!-- 5. Grid 4 Tombol Aksi Utama -->
+      <section aria-label="Menu Aksi Utama" class="grid grid-cols-2 gap-2.5">
+        <button
+          id="btnKlaimTicket"
+          type="button"
+          class="btn-red-gold shine-effect py-3 px-3 rounded-xl text-white font-black text-xs sm:text-sm uppercase tracking-wide flex items-center justify-center gap-1.5 active:scale-95 transition cursor-pointer"
+        >
+          <svg class="w-4 h-4 text-[#ffd700] shrink-0" fill="currentColor" viewBox="0 0 20 20">
+            <path d="M2 6a2 2 0 012-2h12a2 2 0 012 2v2a2 2 0 100 4v2a2 2 0 01-2 2H4a2 2 0 01-2-2v-2a2 2 0 100-4V6z" />
+          </svg>
+          <span>KLAIM TICKET</span>
+        </button>
+
+        <button
+          id="btnKeluar"
+          type="button"
+          class="py-3 px-3 rounded-xl bg-gradient-to-b from-[#1e293b] to-[#0f172a] border border-slate-500/70 text-slate-200 hover:text-white hover:border-[#ffd700]/70 font-extrabold text-xs sm:text-sm uppercase tracking-wide flex items-center justify-center gap-1.5 active:scale-95 transition cursor-pointer shadow"
+        >
+          <svg class="w-4 h-4 text-slate-300 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" />
+          </svg>
+          <span>KELUAR</span>
+        </button>
+
+        <a
+          href="https://click-lynk.com/LIVECHAT_CLICKBET88WL"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-gold-metal py-3 px-3 rounded-xl text-[#0b1630] font-black text-xs sm:text-sm uppercase tracking-wide flex items-center justify-center gap-1.5 active:scale-95 transition text-center"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 20 20">
+            <path fill-rule="evenodd" d="M18 10c0 3.866-3.582 7-8 7a8.841 8.841 0 01-4.083-.98L2 17l1.338-3.123C2.493 12.767 2 11.434 2 10c0-3.866 3.582-7 8-7s8 3.134 8 7zM7 9H5v2h2V9zm8 0h-2v2h2V9zM9 9h2v2H9V9z" clip-rule="evenodd" />
+          </svg>
+          <span>LIVECHAT</span>
+        </a>
+
+        <a
+          href="https://click-lynk.com/GROUP-TELEGRAM"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="py-3 px-3 rounded-xl bg-gradient-to-b from-[#0284c7] to-[#0369a1] border border-[#38bdf8] text-white font-black text-xs sm:text-sm uppercase tracking-wide flex items-center justify-center gap-1.5 hover:brightness-110 active:scale-95 transition shadow text-center"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z" />
+          </svg>
+          <span>TELEGRAM GROUP</span>
+        </a>
       </section>
 
-      <!-- Tier -->
-      <section class="rounded-2xl bg-[#050c1c]/80 border border-white/10 p-3.5">
-        <div class="grid grid-cols-4 sm:grid-cols-7 gap-1.5 text-[11px] text-center font-bold">
-          <div class="rounded-lg bg-[#0d1c3f] border border-white/5 py-1.5 text-[#ffd700]">10</div>
-          <div class="rounded-lg bg-[#0d1c3f] border border-white/5 py-1.5 text-[#ffd700]">15</div>
-          <div class="rounded-lg bg-[#0d1c3f] border border-white/5 py-1.5 text-[#ffd700]">25</div>
-          <div class="rounded-lg bg-[#0d1c3f] border border-white/5 py-1.5 text-[#ffd700]">50</div>
-          <div class="rounded-lg bg-[#0d1c3f] border border-white/5 py-1.5 text-[#ffd700]">100</div>
-          <div class="rounded-lg bg-[#0d1c3f] border border-white/5 py-1.5 text-[#ffd700]">200</div>
-          <div class="rounded-lg bg-[#0d1c3f] border border-white/5 py-1.5 text-[#ffd700]">350</div>
-        </div>
-      </section>
-
+      <!-- Footer -->
+      <footer class="pt-1 text-center text-[11px] text-slate-400">
+        &copy; CLICKBET88 &bull; SEMAKIN AKTIF BERMAIN, BONUS BERLIMPAH
+      </footer>
     </div>
   </main>
 
-  <script>
-const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwcDqxQLgvSrNWTQPsemIIq1jMd7YTlhep2VEXMcbWocKhNhCvXL0dUnkz1HQaJkcDVpw/exec";
-const TIER_BONUS = {
-  10: 5000,
-  15: 10000,
-  25: 20000,
-  50: 35000,
-  100: 75000,
-  200: 160000,
-  350: 300000
-};
+  <!-- Modal 1: TNC PENUKARAN SALDO -->
+  <div
+    id="tncModal"
+    class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="tncModalTitle"
+  >
+    <div class="w-full max-w-[400px] rounded-2xl border-2 border-[#ffd700] metallic-card overflow-hidden shadow-2xl animate-fade-slide">
+      <!-- Modal Header -->
+      <div class="bg-gradient-to-r from-[#102046] via-[#1a346e] to-[#102046] border-b border-[#d4af37]/70 px-5 py-3.5 flex items-center justify-between">
+        <h2 id="tncModalTitle" class="text-sm sm:text-base font-black text-[#ffd700] uppercase tracking-wide flex items-center gap-2">
+          <span>&#128220;</span> TNC Penukaran Saldo
+        </h2>
+        <button
+          id="closeTncTopBtn"
+          type="button"
+          aria-label="Tutup TNC"
+          class="w-7 h-7 rounded-full bg-white/10 hover:bg-white/20 text-slate-200 font-bold text-sm flex items-center justify-center transition cursor-pointer"
+        >
+          &times;
+        </button>
+      </div>
 
-    const step1Tab = document.getElementById("step1Tab");
-    const step2Tab = document.getElementById("step2Tab");
-    const step1Panel = document.getElementById("step1Panel");
-    const step2Panel = document.getElementById("step2Panel");
-    const userInput = document.getElementById("userInput");
-    const cekBtn = document.getElementById("cekBtn");
-    const resultBox = document.getElementById("resultBox");
-
-    const verifiedIdText = document.getElementById("verifiedIdText");
-    const saldoTicketText = document.getElementById("saldoTicketText");
-    const claimSelect = document.getElementById("claimSelect");
-    const selectedTicketText = document.getElementById("selectedTicketText");
-    const bonusText = document.getElementById("bonusText");
-    const eligibilityNote = document.getElementById("eligibilityNote");
-    const backBtn = document.getElementById("backBtn");
-    const claimBtn = document.getElementById("claimBtn");
-
-    const historySection = document.getElementById("historySection");
-    const historyList = document.getElementById("historyList");
-    const clearHistoryBtn = document.getElementById("clearHistoryBtn");
-
-    let currentUserId = "";
-    let currentSaldoTicket = 0;
-
-    const fmtRp = (n) => "Rp" + Number(n || 0).toLocaleString("id-ID");
-
-    function loadHistory() {
-      try { return JSON.parse(localStorage.getItem(HISTORY_KEY)) || []; }
-      catch { return []; }
-    }
-
-    function saveHistoryItem(item) {
-      const items = loadHistory();
-      items.unshift(item);
-      localStorage.setItem(HISTORY_KEY, JSON.stringify(items.slice(0, 5)));
-      renderHistory();
-    }
-
-    function renderHistory() {
-      const items = loadHistory();
-      if (!items.length) {
-        historySection.classList.add("hidden");
-        historyList.innerHTML = "";
-        return;
-      }
-      historySection.classList.remove("hidden");
-      historyList.innerHTML = items.map((item) => `
-        <div class="flex items-center justify-between gap-2 rounded-xl bg-[#0d1c3f]/80 border border-white/5 px-3 py-2 text-xs">
-          <div class="min-w-0">
-            <p class="font-bold text-white truncate">${item.id} <span class="text-[#ffd700]">• ${item.ticket} Ticket (ROW ${item.row})</span></p>
-            <p class="text-[10px] text-slate-400">${item.time}</p>
-          </div>
-          <div class="text-right shrink-0">
-            <p class="font-extrabold text-emerald-400">${fmtRp(item.bonus)}</p>
-            <p class="text-[10px] text-emerald-300/90">${item.status}</p>
-          </div>
+      <!-- Modal Content -->
+      <div class="p-5 space-y-4 max-h-[70vh] overflow-y-auto">
+        <!-- Daftar Penukaran Saldo -->
+        <div class="rounded-xl overflow-hidden border border-[#d4af37]/50 bg-[#060e22]/90">
+          <table class="w-full border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="bg-[#162957] text-[#ffd700] border-b border-[#d4af37]/60 text-[11px] uppercase">
+                <th class="py-2 px-3 text-left">Jumlah Ticket</th>
+                <th class="py-2 px-3 text-right">Saldo Bonus</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-white/10 text-slate-100">
+              <tr>
+                <td class="py-2 px-3 font-bold">10 Ticket</td>
+                <td class="py-2 px-3 text-right font-extrabold text-[#ffd700]">Rp 5.000</td>
+              </tr>
+              <tr>
+                <td class="py-2 px-3 font-bold">15 Ticket</td>
+                <td class="py-2 px-3 text-right font-extrabold text-[#ffd700]">Rp 10.000</td>
+              </tr>
+              <tr>
+                <td class="py-2 px-3 font-bold">25 Ticket</td>
+                <td class="py-2 px-3 text-right font-extrabold text-[#ffd700]">Rp 20.000</td>
+              </tr>
+              <tr>
+                <td class="py-2 px-3 font-bold">50 Ticket</td>
+                <td class="py-2 px-3 text-right font-extrabold text-[#ffd700]">Rp 35.000</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
-      `).join("");
-    }
 
-    function requestAppsScript(params) {
-      const qs = new URLSearchParams({ ...params, t: Date.now() }).toString();
-      const url = `${APPS_SCRIPT_URL}?${qs}`;
+        <!-- Syarat & Ketentuan -->
+        <ul class="space-y-2 text-xs text-slate-200 leading-relaxed list-disc pl-4">
+          <li><strong class="text-[#ffd700]">1 Ticket = Deposit minimal Rp25.000</strong> (dihitung per tiket transaksi deposit yang berhasil/approved).</li>
+          <li>Ticket <strong class="text-white">dapat diklaim harian dan kapanpun</strong> selama jumlah mencukupi.</li>
+          <li><strong class="text-[#ffd700]">Reset data setiap bulan.</strong> Ticket yang tidak diklaim sebelum reset bulanan akan hangus.</li>
+          <li>Klaim saldo bonus dilakukan melalui tombol <strong class="text-white">KLAIM TICKET</strong> atau langsung ke <strong class="text-white">LIVECHAT</strong> resmi CLICKBET88.</li>
+          <li>Keputusan pihak manajemen CLICKBET88 bersifat mutlak dan tidak dapat diganggu gugat.</li>
+        </ul>
+      </div>
 
-      return fetch(url, { cache: "no-store" })
-        .then((r) => {
-          if (!r.ok) throw new Error("HTTP " + r.status);
-          return r.json();
-        })
-        .catch(() => new Promise((resolve, reject) => {
-          const cbName = "cb_" + Math.random().toString(36).slice(2);
-          const script = document.createElement("script");
-          const timer = setTimeout(() => { cleanup(); reject(new Error("Timeout")); }, 10000);
-          function cleanup() { clearTimeout(timer); delete window[cbName]; script.remove(); }
-          window[cbName] = (data) => { cleanup(); resolve(data); };
-          script.src = `${url}&callback=${cbName}`;
-          script.onerror = () => { cleanup(); reject(new Error("JSONP failed")); };
-          document.body.appendChild(script);
-        }));
-    }
+      <!-- Modal Footer -->
+      <div class="px-5 py-3.5 bg-[#060e22]/80 border-t border-[#d4af37]/30 flex justify-end">
+        <button
+          id="closeTncBtn"
+          type="button"
+          class="btn-gold-metal w-full py-2.5 px-4 rounded-xl text-[#0b1630] font-black text-xs uppercase tracking-wider transition cursor-pointer"
+        >
+          Mengerti &amp; Tutup
+        </button>
+      </div>
+    </div>
+  </div>
 
-    function updatePreview() {
-      const ticket = Number(claimSelect.value) || 10;
-      const bonus = TIER_BONUS[ticket] || 0;
-      const ok = currentSaldoTicket >= ticket;
-      selectedTicketText.textContent = `${ticket} Ticket`;
-      bonusText.textContent = fmtRp(bonus);
-      eligibilityNote.textContent = ok
-        ? `Saldo mencukupi untuk TUKAR ${ticket} COLLECTOR TICKET.`
-        : `Saldo Ticket (${currentSaldoTicket}) belum mencukupi untuk ${ticket} Ticket.`;
-      claimBtn.disabled = !ok;
-      claimBtn.classList.toggle("opacity-50", !ok);
-    }
+  <!-- Modal 2: Konfirmasi Klaim Ticket -->
+  <div
+    id="claimModal"
+    class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="claimModalTitle"
+  >
+    <div class="w-full max-w-[380px] rounded-2xl border-2 border-[#ffd700] metallic-card p-5 text-center shadow-2xl animate-fade-slide">
+      <div class="mx-auto w-12 h-12 rounded-full bg-[#dc2626]/20 border border-[#ffd700] flex items-center justify-center text-2xl mb-3">
+        &#127915;
+      </div>
+      <h3 id="claimModalTitle" class="text-base sm:text-lg font-black text-[#ffd700] uppercase">
+        Konfirmasi Klaim Ticket
+      </h3>
+      <p id="claimModalMessage" class="mt-2 text-xs sm:text-sm text-slate-200 leading-relaxed">
+        <!-- Pesan dinamis -->
+      </p>
+      <div class="mt-4 grid grid-cols-2 gap-2.5">
+        <button
+          id="closeClaimBtn"
+          type="button"
+          class="py-2.5 px-3 rounded-xl bg-slate-800 border border-slate-600 text-slate-200 font-bold text-xs uppercase hover:bg-slate-700 transition cursor-pointer"
+        >
+          Tutup
+        </button>
+        <a
+          href="https://click-lynk.com/LIVECHAT_CLICKBET88WL"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-red-gold py-2.5 px-3 rounded-xl text-white font-black text-xs uppercase flex items-center justify-center transition"
+        >
+          Lanjut LiveChat
+        </a>
+      </div>
+    </div>
+  </div>
 
-    function setStep(step) {
-      if (step === 1) {
-        step1Panel.classList.remove("hidden");
-        step2Panel.classList.add("hidden");
-        step1Tab.className = "flex items-center justify-center gap-2 py-2 px-3 rounded-xl text-xs font-bold bg-gradient-to-r from-[#ffd700] to-[#d4af37] text-[#071024] shadow transition";
-        step2Tab.className = "flex items-center justify-center gap-2 py-2 px-3 rounded-xl text-xs font-bold text-slate-400 cursor-not-allowed transition";
-        step2Tab.disabled = true;
-      } else {
-        step1Panel.classList.add("hidden");
-        step2Panel.classList.remove("hidden");
-        step1Tab.className = "flex items-center justify-center gap-2 py-2 px-3 rounded-xl text-xs font-bold text-emerald-300 bg-emerald-500/15 border border-emerald-500/30 transition";
-        step2Tab.className = "flex items-center justify-center gap-2 py-2 px-3 rounded-xl text-xs font-bold bg-gradient-to-r from-[#ffd700] to-[#d4af37] text-[#071024] shadow transition";
-        step2Tab.disabled = false;
-      }
-    }
+  <script>
+    /**
+     * Data sampel member Collector Ticket untuk pengecekan User ID
+     */
+    const dataMember = [
+      { id: "dewaa0503", ticket: 4 },
+      { id: "momsamsul", ticket: 2 },
+      { id: "serliana789", ticket: 1 },
+      { id: "novita24", ticket: 1 },
+      { id: "osakana", ticket: 1 },
+      { id: "rajabandot", ticket: 1 },
+      { id: "winki000", ticket: 1 }
+    ];
 
-    async function handleCek() {
-      const userId = userInput.value.trim();
-      if (!userId) {
-        resultBox.classList.remove("hidden");
-        resultBox.innerHTML = `<p class="text-rose-400 font-semibold text-xs">Masukkan Username / ID terlebih dahulu.</p>`;
+    let activeMember = null;
+
+    /**
+     * Cek jumlah ticket berdasarkan User ID yang dimasukkan
+     */
+    function cekTicket() {
+      const inputEl = document.getElementById("userInput");
+      const resultBox = document.getElementById("resultBox");
+      if (!inputEl || !resultBox) return;
+
+      const rawQuery = inputEl.value.trim();
+      const q = rawQuery.toLowerCase();
+
+      if (!q) {
+        activeMember = null;
+        resultBox.classList.add("hidden");
+        inputEl.focus();
         return;
       }
-      cekBtn.disabled = true;
-      cekBtn.textContent = "...";
-      resultBox.classList.remove("hidden");
-      resultBox.innerHTML = `<p class="text-slate-300 text-xs">sedang mengecek ticked</p>`;
 
-      try {
-        const data = await requestAppsScript({ action: "check", id: userId });
-        if (!data || !data.ok) throw new Error(data?.error || "Gagal");
+      const found = dataMember.find((m) => m.id.toLowerCase() === q);
 
-        currentUserId = data.id || userId;
-        currentSaldoTicket = Math.floor(Number(data.ticket) || 0);
+      resultBox.classList.remove("hidden", "animate-fade-slide");
+      void resultBox.offsetWidth;
+      resultBox.classList.add("animate-fade-slide");
 
-        if (data.found && currentSaldoTicket >= 10) {
-          verifiedIdText.textContent = currentUserId;
-          saldoTicketText.textContent = `${currentSaldoTicket} Ticket`;
+      if (found) {
+        activeMember = found;
+        const sisa = found.ticket >= 10
+          ? `<span class="text-emerald-300 font-bold">Sudah bisa klaim! Klik tombol KLAIM TICKET.</span>`
+          : `Kurang <strong class="text-[#ffd700]">${10 - found.ticket} ticket</strong> untuk penukaran saldo minimal.`;
 
-          // Pilih tier tertinggi yang masih terjangkau saldo
-          const tiers = [350, 200, 100, 50, 25, 15, 10];
-          const best = tiers.find((t) => currentSaldoTicket >= t) || 10;
-          claimSelect.value = String(best);
-          updatePreview();
-
-          resultBox.innerHTML = `<p class="text-emerald-400 font-semibold text-xs">Ticket ditemukan. Pilih paket klaim di Step 2.</p>`;
-          setStep(2);
-        } else {
-          resultBox.innerHTML = `
-            <p class="text-[#ffd700] font-bold text-xs">Ticket Belum Mencukupi / Tidak Ditemukan</p>
-            <p class="text-slate-300 text-xs mt-1">ID <span class="text-white font-semibold">${currentUserId}</span> memiliki ${currentSaldoTicket} Ticket (min. 10 Ticket).</p>
-          `;
-        }
-      } catch (err) {
-        resultBox.innerHTML = `<p class="text-rose-400 font-bold text-xs">Gagal membaca data COLLECTOR TICKET</p>`;
-      } finally {
-        cekBtn.disabled = false;
-        cekBtn.textContent = "Cek";
-      }
-    }
-
-    async function handleClaim() {
-      const ticket = Number(claimSelect.value) || 0;
-      const bonus = TIER_BONUS[ticket] || 0;
-      if (currentSaldoTicket < ticket) return updatePreview();
-
-      claimBtn.disabled = true;
-      claimBtn.textContent = "Mengirim...";
-
-      try {
-        const data = await requestAppsScript({ action: "claim", id: currentUserId, ticket, bonus });
-        if (!data || !data.ok) throw new Error(data?.error || "Gagal klaim");
-
-        const timeLabel = new Date().toLocaleString("id-ID", { timeZone: "Asia/Jakarta", day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" }) + " WIB";
-        saveHistoryItem({ id: currentUserId, ticket, bonus, row: data.row, status: data.status || "BERHASIL SEND", time: timeLabel });
-
-        resultBox.classList.remove("hidden");
         resultBox.innerHTML = `
-          <p class="text-emerald-400 font-extrabold text-xs">${data.status || "BERHASIL SEND"}</p>
-          <p class="text-slate-200 text-xs mt-1">
-            <span class="font-bold text-white">${currentUserId}</span> • <span class="text-[#ffd700] font-bold">${ticket} Ticket</span> (${fmtRp(bonus)}) • <span class="text-sky-300 font-bold">ROW ${data.row}</span>
-          </p>
+          <div class="flex items-center justify-between bg-[#0c1a3d] rounded-lg px-3 py-2 border border-[#d4af37]/40">
+            <div class="text-left">
+              <div class="text-[10px] uppercase tracking-wider text-slate-400">User ID</div>
+              <div class="text-sm font-extrabold text-white">${found.id}</div>
+            </div>
+            <div class="text-right">
+              <div class="text-[10px] uppercase tracking-wider text-slate-400">Total Ticket</div>
+              <div class="text-base font-black text-[#ffd700]">${found.ticket} Ticket</div>
+            </div>
+          </div>
+          <p class="mt-2 text-[11px] text-slate-300 text-center">${sisa}</p>
         `;
-      } catch (err) {
-        resultBox.classList.remove("hidden");
-        resultBox.innerHTML = `<p class="text-rose-400 font-bold text-xs">Gagal mengirim klaim.</p>`;
-      } finally {
-        updatePreview();
-        claimBtn.textContent = "Kirim Klaim Ticket";
+      } else {
+        activeMember = { id: rawQuery, ticket: 0 };
+        resultBox.innerHTML = `
+          <div class="text-center text-xs text-slate-200">
+            User ID <strong class="text-white">${rawQuery}</strong> saat ini memiliki <strong class="text-[#ffd700]">0 Ticket</strong>.<br />
+            <span class="text-[11px] text-slate-400">Deposit minimal Rp25.000 untuk mulai mengumpulkan ticket!</span>
+          </div>
+        `;
       }
     }
 
-    cekBtn.addEventListener("click", handleCek);
-    userInput.addEventListener("keydown", (e) => { if (e.key === "Enter") handleCek(); });
-    claimSelect.addEventListener("change", updatePreview);
-    backBtn.addEventListener("click", () => {
-      currentUserId = "";
-      currentSaldoTicket = 0;
-      resultBox.classList.add("hidden");
-      setStep(1);
-      userInput.focus();
-    });
-    clearHistoryBtn.addEventListener("click", () => {
-      localStorage.removeItem(HISTORY_KEY);
-      renderHistory();
-    });
-    claimBtn.addEventListener("click", handleClaim);
+    /**
+     * Reset pencarian User ID (tombol KELUAR)
+     */
+    function keluarSesi() {
+      const inputEl = document.getElementById("userInput");
+      const resultBox = document.getElementById("resultBox");
+      activeMember = null;
+      if (inputEl) {
+        inputEl.value = "";
+        inputEl.focus();
+      }
+      if (resultBox) {
+        resultBox.classList.add("hidden");
+        resultBox.innerHTML = "";
+      }
+    }
 
-    renderHistory();
+    /**
+     * Tampilkan modal TNC Penukaran Saldo
+     */
+    function bukaModalTnc() {
+      document.getElementById("tncModal")?.classList.remove("hidden");
+    }
+
+    function tutupModalTnc() {
+      document.getElementById("tncModal")?.classList.add("hidden");
+    }
+
+    /**
+     * Tampilkan modal konfirmasi Klaim Ticket
+     */
+    function bukaModalKlaim() {
+      const modal = document.getElementById("claimModal");
+      const msg = document.getElementById("claimModalMessage");
+      const inputVal = document.getElementById("userInput")?.value.trim();
+      if (!modal || !msg) return;
+
+      if (activeMember && activeMember.ticket > 0) {
+        msg.innerHTML = `
+          ID <strong class="text-white">${activeMember.id}</strong> terdeteksi memiliki <strong class="text-[#ffd700]">${activeMember.ticket} Ticket</strong>.<br />
+          Silakan lanjut ke <strong>LiveChat CLICKBET88</strong> untuk proses klaim saldo bonus Anda!
+        `;
+      } else if (inputVal) {
+        msg.innerHTML = `
+          ID <strong class="text-white">${inputVal}</strong> belum memiliki ticket atau belum dicek.<br />
+          Hubungi <strong>LiveChat CLICKBET88</strong> untuk bantuan pengecekan data deposit.
+        `;
+      } else {
+        msg.innerHTML = `
+          Masukkan <strong>User ID Anda</strong> terlebih dahulu atau langsung hubungi <strong>LiveChat CLICKBET88</strong> untuk klaim ticket.
+        `;
+      }
+
+      modal.classList.remove("hidden");
+    }
+
+    function tutupModalKlaim() {
+      document.getElementById("claimModal")?.classList.add("hidden");
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      // Form pencarian
+      document.getElementById("cekBtn")?.addEventListener("click", cekTicket);
+      document.getElementById("userInput")?.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") {
+          e.preventDefault();
+          cekTicket();
+        }
+      });
+
+      // Tombol TNC Modal
+      document.getElementById("btnTnc")?.addEventListener("click", bukaModalTnc);
+      document.getElementById("closeTncBtn")?.addEventListener("click", tutupModalTnc);
+      document.getElementById("closeTncTopBtn")?.addEventListener("click", tutupModalTnc);
+      document.getElementById("tncModal")?.addEventListener("click", (e) => {
+        if (e.target.id === "tncModal") tutupModalTnc();
+      });
+
+      // Tombol Aksi Utama
+      document.getElementById("btnKlaimTicket")?.addEventListener("click", bukaModalKlaim);
+      document.getElementById("btnKeluar")?.addEventListener("click", keluarSesi);
+      document.getElementById("closeClaimBtn")?.addEventListener("click", tutupModalKlaim);
+      document.getElementById("claimModal")?.addEventListener("click", (e) => {
+        if (e.target.id === "claimModal") tutupModalKlaim();
+      });
+    });
   </script>
 </body>
 </html>
