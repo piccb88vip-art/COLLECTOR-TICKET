@@ -4,9 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CLICKBET88 - TICKET COLLECTOR</title>
-  <!-- Load Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Load Inter Font -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
@@ -63,15 +61,11 @@
 </head>
 <body class="min-h-screen w-full text-white flex items-center justify-center p-3 sm:p-5">
 
-  <!-- Main Compact Container -->
   <main class="w-full max-w-[440px] rounded-2xl border-2 border-[#d4af37] metallic-card overflow-hidden">
-
-    <!-- 1. Top Visual Banner -->
     <div class="relative w-full bg-[#071026] border-b-2 border-[#d4af37]">
       <img
         src="http://plcl.me/images/2ZfdP.png"
         alt="CLICKBET88 Ticket Collector Banner"
-        onerror="this.onerror=null; this.src='https://placehold.co/880x320/0a1736/ffd700?text=CLICKBET88+%E2%80%A2+TICKET+COLLECTOR';"
         class="w-full h-auto block object-cover"
       />
       <div class="bg-gradient-to-r from-[#7f1d1d] via-[#b91c1c] to-[#7f1d1d] border-t border-[#ffd700]/60 py-1.5 px-3 text-center">
@@ -81,10 +75,7 @@
       </div>
     </div>
 
-    <!-- Card Body -->
     <div class="p-4 sm:p-5 space-y-4">
-
-      <!-- 2. Header Promo -->
       <header class="text-center">
         <h1 class="text-xl sm:text-2xl font-black tracking-tight text-gold-gradient uppercase drop-shadow">
           TICKET COLLECTOR
@@ -94,7 +85,6 @@
         </p>
       </header>
 
-      <!-- 3. Form Cek Ticket -->
       <section aria-label="Cek Ticket" class="rounded-xl bg-[#060e22]/90 border border-[#d4af37]/50 p-3 shadow-inner">
         <div class="flex gap-2">
           <input
@@ -112,35 +102,27 @@
             Cek
           </button>
         </div>
-
-        <!-- Hasil Pencarian User -->
         <div id="resultBox" role="status" aria-live="polite" class="hidden mt-3 pt-3 border-t border-[#d4af37]/30"></div>
       </section>
 
-      <!-- 4. Tombol TNC PENUKARAN SALDO (Pop-Up Modal) -->
       <div>
         <button
           id="btnTnc"
           type="button"
           class="w-full py-2.5 px-4 rounded-xl bg-[#0c1a3d] hover:bg-[#142859] border border-[#d4af37] text-[#ffd700] font-extrabold text-xs sm:text-sm uppercase tracking-wider flex items-center justify-center gap-2 shadow transition active:scale-[0.98] cursor-pointer"
         >
-          <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 20 20">
-            <path fill-rule="evenodd" d="M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 6a1 1 0 011-1h6a1 1 0 110 2H7a1 1 0 01-1-1zm1 3a1 1 0 100 2h6a1 1 0 100-2H7z" clip-rule="evenodd" />
-          </svg>
+          <span>&#128220;</span>
           <span>TNC PENUKARAN SALDO</span>
         </button>
       </div>
 
-      <!-- 5. Grid 4 Tombol Aksi Utama -->
       <section aria-label="Menu Aksi Utama" class="grid grid-cols-2 gap-2.5">
         <button
           id="btnKlaimTicket"
           type="button"
           class="btn-red-gold shine-effect py-3 px-3 rounded-xl text-white font-black text-xs sm:text-sm uppercase tracking-wide flex items-center justify-center gap-1.5 active:scale-95 transition cursor-pointer"
         >
-          <svg class="w-4 h-4 text-[#ffd700] shrink-0" fill="currentColor" viewBox="0 0 20 20">
-            <path d="M2 6a2 2 0 012-2h12a2 2 0 012 2v2a2 2 0 100 4v2a2 2 0 01-2 2H4a2 2 0 01-2-2v-2a2 2 0 100-4V6z" />
-          </svg>
+          <span>&#127915;</span>
           <span>KLAIM TICKET</span>
         </button>
 
@@ -149,9 +131,7 @@
           type="button"
           class="py-3 px-3 rounded-xl bg-gradient-to-b from-[#1e293b] to-[#0f172a] border border-slate-500/70 text-slate-200 hover:text-white hover:border-[#ffd700]/70 font-extrabold text-xs sm:text-sm uppercase tracking-wide flex items-center justify-center gap-1.5 active:scale-95 transition cursor-pointer shadow"
         >
-          <svg class="w-4 h-4 text-slate-300 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" />
-          </svg>
+          <span>&#8617;</span>
           <span>KELUAR</span>
         </button>
 
@@ -161,9 +141,7 @@
           rel="noopener noreferrer"
           class="btn-gold-metal py-3 px-3 rounded-xl text-[#0b1630] font-black text-xs sm:text-sm uppercase tracking-wide flex items-center justify-center gap-1.5 active:scale-95 transition text-center"
         >
-          <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 20 20">
-            <path fill-rule="evenodd" d="M18 10c0 3.866-3.582 7-8 7a8.841 8.841 0 01-4.083-.98L2 17l1.338-3.123C2.493 12.767 2 11.434 2 10c0-3.866 3.582-7 8-7s8 3.134 8 7zM7 9H5v2h2V9zm8 0h-2v2h2V9zM9 9h2v2H9V9z" clip-rule="evenodd" />
-          </svg>
+          <span>&#128172;</span>
           <span>LIVECHAT</span>
         </a>
 
@@ -173,30 +151,24 @@
           rel="noopener noreferrer"
           class="py-3 px-3 rounded-xl bg-gradient-to-b from-[#0284c7] to-[#0369a1] border border-[#38bdf8] text-white font-black text-xs sm:text-sm uppercase tracking-wide flex items-center justify-center gap-1.5 hover:brightness-110 active:scale-95 transition shadow text-center"
         >
-          <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24">
-            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z" />
-          </svg>
+          <span>&#9992;</span>
           <span>TELEGRAM GROUP</span>
         </a>
       </section>
 
-      <!-- Footer -->
       <footer class="pt-1 text-center text-[11px] text-slate-400">
         &copy; CLICKBET88 &bull; SEMAKIN AKTIF BERMAIN, BONUS BERLIMPAH
       </footer>
     </div>
   </main>
 
-  <!-- Modal 1: TNC PENUKARAN SALDO -->
-  <div id="tncModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="tncModalTitle">
+  <!-- Modal TNC -->
+  <div id="tncModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true">
     <div class="w-full max-w-[400px] rounded-2xl border-2 border-[#ffd700] metallic-card overflow-hidden shadow-2xl animate-fade-slide">
       <div class="bg-gradient-to-r from-[#102046] via-[#1a346e] to-[#102046] border-b border-[#d4af37]/70 px-5 py-3.5 flex items-center justify-between">
-        <h2 id="tncModalTitle" class="text-sm sm:text-base font-black text-[#ffd700] uppercase tracking-wide flex items-center gap-2">
-          <span>&#128220;</span> TNC Penukaran Saldo
-        </h2>
-        <button id="closeTncTopBtn" type="button" aria-label="Tutup TNC" class="w-7 h-7 rounded-full bg-white/10 hover:bg-white/20 text-slate-200 font-bold text-sm flex items-center justify-center transition cursor-pointer">&times;</button>
+        <h2 class="text-sm sm:text-base font-black text-[#ffd700] uppercase tracking-wide">&#128220; TNC Penukaran Saldo</h2>
+        <button id="closeTncTopBtn" type="button" class="w-7 h-7 rounded-full bg-white/10 hover:bg-white/20 text-slate-200 font-bold text-sm flex items-center justify-center cursor-pointer">&times;</button>
       </div>
-
       <div class="p-5 space-y-4 max-h-[70vh] overflow-y-auto">
         <div class="rounded-xl overflow-hidden border border-[#d4af37]/50 bg-[#060e22]/90">
           <table class="w-full border-collapse text-xs sm:text-sm">
@@ -217,7 +189,6 @@
             </tbody>
           </table>
         </div>
-
         <ul class="space-y-2 text-xs text-slate-200 leading-relaxed list-disc pl-4">
           <li><strong class="text-[#ffd700]">1 Ticket = Deposit minimal Rp25.000</strong> (dihitung per tiket transaksi deposit yang berhasil/approved).</li>
           <li>Ticket <strong class="text-white">dapat diklaim harian dan kapanpun</strong> selama jumlah mencukupi.</li>
@@ -226,111 +197,70 @@
           <li>Keputusan pihak manajemen CLICKBET88 bersifat mutlak dan tidak dapat diganggu gugat.</li>
         </ul>
       </div>
-
-      <div class="px-5 py-3.5 bg-[#060e22]/80 border-t border-[#d4af37]/30 flex justify-end">
-        <button id="closeTncBtn" type="button" class="btn-gold-metal w-full py-2.5 px-4 rounded-xl text-[#0b1630] font-black text-xs uppercase tracking-wider transition cursor-pointer">
-          Mengerti &amp; Tutup
-        </button>
+      <div class="px-5 py-3.5 bg-[#060e22]/80 border-t border-[#d4af37]/30">
+        <button id="closeTncBtn" type="button" class="btn-gold-metal w-full py-2.5 px-4 rounded-xl text-[#0b1630] font-black text-xs uppercase tracking-wider cursor-pointer">Mengerti &amp; Tutup</button>
       </div>
     </div>
   </div>
 
-  <!-- Modal 2: Klaim Ticket (Pilih Tier -> Input ke Sheet J,K,L -> Kirim ke Lark) -->
-  <div id="claimModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="claimModalTitle">
+  <!-- Modal Klaim -->
+  <div id="claimModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true">
     <div class="w-full max-w-[390px] rounded-2xl border-2 border-[#ffd700] metallic-card p-5 text-center shadow-2xl animate-fade-slide">
-      <div class="mx-auto w-12 h-12 rounded-full bg-[#dc2626]/20 border border-[#ffd700] flex items-center justify-center text-2xl mb-3">
-        &#127915;
-      </div>
-      <h3 id="claimModalTitle" class="text-base sm:text-lg font-black text-[#ffd700] uppercase">
-        Klaim Ticket Collector
-      </h3>
+      <div class="mx-auto w-12 h-12 rounded-full bg-[#dc2626]/20 border border-[#ffd700] flex items-center justify-center text-2xl mb-3">&#127915;</div>
+      <h3 class="text-base sm:text-lg font-black text-[#ffd700] uppercase">Klaim Ticket Collector</h3>
       <p id="claimModalMessage" class="mt-2 text-xs sm:text-sm text-slate-200 leading-relaxed"></p>
-
-      <!-- Pilih Tier Ticket -->
       <div id="tierSelectorWrap" class="hidden mt-4 text-left">
-        <label for="tierSelect" class="block text-[11px] font-bold uppercase tracking-wider text-[#ffd700] mb-1.5">
-          Pilih Jumlah Ticket yang Diklaim:
-        </label>
-        <select
-          id="tierSelect"
-          class="w-full px-3.5 py-2.5 rounded-xl bg-[#0c1a3d] border border-[#d4af37] text-white text-xs sm:text-sm font-bold focus:outline-none focus:ring-2 focus:ring-[#ffd700]"
-        >
-          <option value="10">10 Ticket — Bonus Rp 5.000</option>
-          <option value="15">15 Ticket — Bonus Rp 10.000</option>
-          <option value="25">25 Ticket — Bonus Rp 20.000</option>
-          <option value="50">50 Ticket — Bonus Rp 35.000</option>
-          <option value="100">100 Ticket — Bonus Rp 75.000</option>
-          <option value="200">200 Ticket — Bonus Rp 160.000</option>
-          <option value="350">350 Ticket — Bonus Rp 300.000</option>
-        </select>
+        <label for="tierSelect" class="block text-[11px] font-bold uppercase tracking-wider text-[#ffd700] mb-1.5">Pilih Jumlah Ticket yang Diklaim:</label>
+        <select id="tierSelect" class="w-full px-3.5 py-2.5 rounded-xl bg-[#0c1a3d] border border-[#d4af37] text-white text-xs sm:text-sm font-bold focus:outline-none focus:ring-2 focus:ring-[#ffd700]"></select>
       </div>
-
-      <!-- Status Proses Klaim -->
       <div id="claimStatusBox" class="hidden mt-3 rounded-xl px-3 py-2.5 text-xs font-semibold border"></div>
-
       <div class="mt-4 grid grid-cols-2 gap-2.5">
-        <button
-          id="closeClaimBtn"
-          type="button"
-          class="py-2.5 px-3 rounded-xl bg-slate-800 border border-slate-600 text-slate-200 font-bold text-xs uppercase hover:bg-slate-700 transition cursor-pointer"
-        >
-          Tutup
-        </button>
-        <button
-          id="submitClaimBtn"
-          type="button"
-          class="btn-red-gold py-2.5 px-3 rounded-xl text-white font-black text-xs uppercase flex items-center justify-center transition cursor-pointer"
-        >
-          Kirim Klaim
-        </button>
+        <button id="closeClaimBtn" type="button" class="py-2.5 px-3 rounded-xl bg-slate-800 border border-slate-600 text-slate-200 font-bold text-xs uppercase hover:bg-slate-700 cursor-pointer">Tutup</button>
+        <button id="submitClaimBtn" type="button" class="btn-red-gold py-2.5 px-3 rounded-xl text-white font-black text-xs uppercase flex items-center justify-center cursor-pointer">Kirim Klaim</button>
       </div>
     </div>
   </div>
 
   <script>
-    // URL Web App Google Apps Script Anda
     const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyp3Nf6CeOhIGaN5EM-LnTqwS2gGy4JLhZrXVoW7r-Pvle1cEk2d4gHuJcupubPpPLCyA/exec";
-
-    const TIER_BONUS = {
-      10: 5000,
-      15: 10000,
-      25: 20000,
-      50: 35000,
-      100: 75000,
-      200: 160000,
-      350: 300000
-    };
+    const TIER_BONUS = { 10: 5000, 15: 10000, 25: 20000, 50: 35000, 100: 75000, 200: 160000, 350: 300000 };
     const VALID_TIERS = [10, 15, 25, 50, 100, 200, 350];
-
     let activeMember = null;
 
-    /**
-     * Helper JSONP sesuai format callback di Code.gs
-     */
-    function jsonpRequest(params) {
+    function jsonpRequest(params, retries = 1) {
       return new Promise((resolve, reject) => {
         const cbName = "cb_ticket_" + Date.now() + "_" + Math.floor(Math.random() * 10000);
         const query = new URLSearchParams({ ...params, callback: cbName });
         const script = document.createElement("script");
-        const timeout = setTimeout(() => {
+        let done = false;
+
+        const timer = setTimeout(() => {
+          if (done) return;
+          done = true;
           cleanup();
-          reject(new Error("Koneksi ke server timeout."));
-        }, 15000);
+          if (retries > 0) resolve(jsonpRequest(params, retries - 1));
+          else reject(new Error("Koneksi ke server timeout (30s)."));
+        }, 30000);
 
         function cleanup() {
-          clearTimeout(timeout);
-          delete window[cbName];
+          clearTimeout(timer);
+          try { delete window[cbName]; } catch (_) { window[cbName] = undefined; }
           if (script.parentNode) script.parentNode.removeChild(script);
         }
 
         window[cbName] = (data) => {
+          if (done) return;
+          done = true;
           cleanup();
           resolve(data);
         };
 
         script.onerror = () => {
+          if (done) return;
+          done = true;
           cleanup();
-          reject(new Error("Gagal menghubungi server Google Sheets."));
+          if (retries > 0) resolve(jsonpRequest(params, retries - 1));
+          else reject(new Error("Gagal memuat data dari Apps Script."));
         };
 
         script.src = `${APPS_SCRIPT_URL}?${query.toString()}`;
@@ -338,40 +268,28 @@
       });
     }
 
-    /**
-     * 1. Cek Ticket (action=check)
-     */
     async function cekTicket() {
       const inputEl = document.getElementById("userInput");
       const cekBtn = document.getElementById("cekBtn");
       const resultBox = document.getElementById("resultBox");
-      if (!inputEl || !resultBox || !cekBtn) return;
-
       const rawQuery = inputEl.value.trim();
       if (!rawQuery) {
         activeMember = null;
         resultBox.classList.add("hidden");
-        inputEl.focus();
         return;
       }
 
       cekBtn.disabled = true;
       cekBtn.textContent = "...";
       resultBox.classList.remove("hidden", "animate-fade-slide");
-      resultBox.innerHTML = `<p class="text-xs text-slate-300 text-center">Mengecek saldo ticket di Google Sheets...</p>`;
+      resultBox.innerHTML = `<p class="text-xs text-slate-300 text-center">Mohon Ditunggu Beberapa Saat...</p>`;
 
       try {
         const res = await jsonpRequest({ action: "check", id: rawQuery });
-
-        if (!res.ok) {
-          throw new Error(res.error || "Gagal membaca data.");
-        }
+        if (!res.ok) throw new Error(res.error || "Gagal membaca data.");
 
         const ticket = Number(res.ticket) || 0;
         activeMember = { id: res.id || rawQuery, found: !!res.found, ticket };
-
-        void resultBox.offsetWidth;
-        resultBox.classList.add("animate-fade-slide");
 
         if (res.found) {
           const sisa = ticket >= 10
@@ -407,9 +325,6 @@
       }
     }
 
-    /**
-     * 2. Buka Modal Klaim Ticket
-     */
     function bukaModalKlaim() {
       const modal = document.getElementById("claimModal");
       const msg = document.getElementById("claimModalMessage");
@@ -417,7 +332,6 @@
       const tierSelect = document.getElementById("tierSelect");
       const submitBtn = document.getElementById("submitClaimBtn");
       const statusBox = document.getElementById("claimStatusBox");
-      if (!modal || !msg || !tierWrap || !tierSelect || !submitBtn || !statusBox) return;
 
       statusBox.classList.add("hidden");
       statusBox.textContent = "";
@@ -431,10 +345,7 @@
       }
 
       if (activeMember.ticket < 10) {
-        msg.innerHTML = `
-          ID <strong class="text-white">${activeMember.id}</strong> saat ini memiliki <strong class="text-[#ffd700]">${activeMember.ticket} Ticket</strong>.<br />
-          Minimal klaim adalah <strong>10 Ticket</strong>. Kurang <strong>${10 - activeMember.ticket} ticket</strong> lagi.
-        `;
+        msg.innerHTML = `ID <strong class="text-white">${activeMember.id}</strong> memiliki <strong class="text-[#ffd700]">${activeMember.ticket} Ticket</strong>. Minimal klaim <strong>10 Ticket</strong>.`;
         tierWrap.classList.add("hidden");
         submitBtn.classList.add("hidden");
         modal.classList.remove("hidden");
@@ -446,10 +357,7 @@
         .map((t) => `<option value="${t}">${t} Ticket — Bonus Rp ${TIER_BONUS[t].toLocaleString("id-ID")}</option>`)
         .join("");
 
-      msg.innerHTML = `
-        ID <strong class="text-white">${activeMember.id}</strong> memiliki <strong class="text-[#ffd700]">${activeMember.ticket} Ticket</strong>.<br />
-        Data klaim akan diinput ke sistem dan otomatis diteruskan ke <strong>Lark</strong>.
-      `;
+      msg.innerHTML = `ID <strong class="text-white">${activeMember.id}</strong> memiliki <strong class="text-[#ffd700]">${activeMember.ticket} Ticket</strong>. Data akan diinput ke Sheet &amp; dikirim ke <strong>Lark</strong>.`;
       tierWrap.classList.remove("hidden");
       submitBtn.classList.remove("hidden");
       submitBtn.disabled = false;
@@ -457,16 +365,11 @@
       modal.classList.remove("hidden");
     }
 
-    /**
-     * 3. Proses Input ke Sheet (J,K,L) & Kirim ke Lark (action=claim)
-     */
     async function kirimKlaimKeSheetDanLark() {
       if (!activeMember) return;
       const tierSelect = document.getElementById("tierSelect");
       const submitBtn = document.getElementById("submitClaimBtn");
       const statusBox = document.getElementById("claimStatusBox");
-      if (!tierSelect || !submitBtn || !statusBox) return;
-
       const claimTicket = Number(tierSelect.value);
       const bonus = TIER_BONUS[claimTicket] || 0;
 
@@ -476,29 +379,18 @@
       statusBox.textContent = "Menginput data ke Google Sheets & mengirim ke Lark...";
 
       try {
-        const res = await jsonpRequest({
-          action: "claim",
-          id: activeMember.id,
-          ticket: claimTicket,
-          bonus: bonus
-        });
-
-        if (!res.ok) {
-          throw new Error(res.error || "Klaim gagal diproses.");
-        }
+        const res = await jsonpRequest({ action: "claim", id: activeMember.id, ticket: claimTicket, bonus });
+        if (!res.ok) throw new Error(res.error || "Klaim gagal diproses.");
 
         const isSent = res.status === "BERHASIL SEND";
         statusBox.className = isSent
           ? "mt-3 rounded-xl px-3 py-2.5 text-xs font-semibold border border-emerald-400/60 bg-emerald-900/40 text-emerald-200"
           : "mt-3 rounded-xl px-3 py-2.5 text-xs font-semibold border border-amber-400/60 bg-amber-900/40 text-amber-200";
-
         statusBox.innerHTML = isSent
           ? `&#9989; Klaim <b>${res.claimedTicket} Ticket</b> (<b>Rp ${Number(res.bonus).toLocaleString("id-ID")}</b>) tercatat di <b>ROW ${res.row}</b> &amp; <b>BERHASIL SEND</b> ke Lark!`
-          : `&#9888;&#65039; Data masuk di <b>ROW ${res.row}</b>, namun status Lark: <b>${res.status}</b>. Hubungi LiveChat.`;
+          : `&#9888;&#65039; Data masuk di <b>ROW ${res.row}</b>, status Lark: <b>${res.status}</b>.`;
 
         submitBtn.textContent = "Selesai";
-
-        // Perbarui saldo ticket secara otomatis
         setTimeout(() => { cekTicket(); }, 800);
       } catch (err) {
         statusBox.className = "mt-3 rounded-xl px-3 py-2.5 text-xs font-semibold border border-red-400/60 bg-red-900/40 text-red-200";
@@ -509,43 +401,27 @@
     }
 
     function keluarSesi() {
+      activeMember = null;
       const inputEl = document.getElementById("userInput");
       const resultBox = document.getElementById("resultBox");
-      activeMember = null;
-      if (inputEl) {
-        inputEl.value = "";
-        inputEl.focus();
-      }
-      if (resultBox) {
-        resultBox.classList.add("hidden");
-        resultBox.innerHTML = "";
-      }
+      inputEl.value = "";
+      resultBox.classList.add("hidden");
+      resultBox.innerHTML = "";
+      inputEl.focus();
     }
 
-    function bukaModalTnc() { document.getElementById("tncModal")?.classList.remove("hidden"); }
-    function tutupModalTnc() { document.getElementById("tncModal")?.classList.add("hidden"); }
-    function tutupModalKlaim() { document.getElementById("claimModal")?.classList.add("hidden"); }
-
     document.addEventListener("DOMContentLoaded", () => {
-      document.getElementById("cekBtn")?.addEventListener("click", cekTicket);
-      document.getElementById("userInput")?.addEventListener("keydown", (e) => {
-        if (e.key === "Enter") { e.preventDefault(); cekTicket(); }
-      });
-
-      document.getElementById("btnTnc")?.addEventListener("click", bukaModalTnc);
-      document.getElementById("closeTncBtn")?.addEventListener("click", tutupModalTnc);
-      document.getElementById("closeTncTopBtn")?.addEventListener("click", tutupModalTnc);
-      document.getElementById("tncModal")?.addEventListener("click", (e) => {
-        if (e.target.id === "tncModal") tutupModalTnc();
-      });
-
-      document.getElementById("btnKlaimTicket")?.addEventListener("click", bukaModalKlaim);
-      document.getElementById("submitClaimBtn")?.addEventListener("click", kirimKlaimKeSheetDanLark);
-      document.getElementById("btnKeluar")?.addEventListener("click", keluarSesi);
-      document.getElementById("closeClaimBtn")?.addEventListener("click", tutupModalKlaim);
-      document.getElementById("claimModal")?.addEventListener("click", (e) => {
-        if (e.target.id === "claimModal") tutupModalKlaim();
-      });
+      document.getElementById("cekBtn").addEventListener("click", cekTicket);
+      document.getElementById("userInput").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); cekTicket(); } });
+      document.getElementById("btnTnc").addEventListener("click", () => document.getElementById("tncModal").classList.remove("hidden"));
+      document.getElementById("closeTncBtn").addEventListener("click", () => document.getElementById("tncModal").classList.add("hidden"));
+      document.getElementById("closeTncTopBtn").addEventListener("click", () => document.getElementById("tncModal").classList.add("hidden"));
+      document.getElementById("tncModal").addEventListener("click", (e) => { if (e.target.id === "tncModal") e.target.classList.add("hidden"); });
+      document.getElementById("btnKlaimTicket").addEventListener("click", bukaModalKlaim);
+      document.getElementById("submitClaimBtn").addEventListener("click", kirimKlaimKeSheetDanLark);
+      document.getElementById("btnKeluar").addEventListener("click", keluarSesi);
+      document.getElementById("closeClaimBtn").addEventListener("click", () => document.getElementById("claimModal").classList.add("hidden"));
+      document.getElementById("claimModal").addEventListener("click", (e) => { if (e.target.id === "claimModal") e.target.classList.add("hidden"); });
     });
   </script>
 </body>
