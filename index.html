@@ -288,10 +288,8 @@
   </div>
 
   <script>
-    // =========================================================================
-    // TEMPEL URL WEB APP GOOGLE APPS SCRIPT ANDA DI SINI
-    // =========================================================================
-    const APPS_SCRIPT_URL = "URL_WEB_APP_APPS_SCRIPT_ANDA";
+    // URL Web App Google Apps Script Anda
+    const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyp3Nf6CeOhIGaN5EM-LnTqwS2gGy4JLhZrXVoW7r-Pvle1cEk2d4gHuJcupubPpPLCyA/exec";
 
     const TIER_BONUS = {
       10: 5000,
@@ -311,11 +309,6 @@
      */
     function jsonpRequest(params) {
       return new Promise((resolve, reject) => {
-        if (!APPS_SCRIPT_URL || APPS_SCRIPT_URL.includes("URL_WEB_APP_APPS_SCRIPT_ANDA")) {
-          reject(new Error("URL Web App Apps Script belum diisi."));
-          return;
-        }
-
         const cbName = "cb_ticket_" + Date.now() + "_" + Math.floor(Math.random() * 10000);
         const query = new URLSearchParams({ ...params, callback: cbName });
         const script = document.createElement("script");
@@ -448,7 +441,6 @@
         return;
       }
 
-      // Filter hanya tier yang sesuai saldo ticket member
       tierSelect.innerHTML = VALID_TIERS
         .filter((t) => t <= activeMember.ticket)
         .map((t) => `<option value="${t}">${t} Ticket — Bonus Rp ${TIER_BONUS[t].toLocaleString("id-ID")}</option>`)
@@ -506,7 +498,7 @@
 
         submitBtn.textContent = "Selesai";
 
-        // Perbarui tampilan saldo lokal & refresh cek ulang
+        // Perbarui saldo ticket secara otomatis
         setTimeout(() => { cekTicket(); }, 800);
       } catch (err) {
         statusBox.className = "mt-3 rounded-xl px-3 py-2.5 text-xs font-semibold border border-red-400/60 bg-red-900/40 text-red-200";
