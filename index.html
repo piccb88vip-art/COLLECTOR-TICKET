@@ -357,7 +357,7 @@
         .map((t) => `<option value="${t}">${t} Ticket — Bonus Rp ${TIER_BONUS[t].toLocaleString("id-ID")}</option>`)
         .join("");
 
-      msg.innerHTML = `ID <strong class="text-white">${activeMember.id}</strong> memiliki <strong class="text-[#ffd700]">${activeMember.ticket} Ticket</strong>. Data akan diinput ke Sheet &amp; dikirim ke <strong>Lark</strong>.`;
+      msg.innerHTML = `ID <strong class="text-white">${activeMember.id}</strong> memiliki <strong class="text-[#ffd700]">${activeMember.ticket} Ticket</strong>. Data akan dikirim ke admin &amp; saldo otomatis masuk ke <strong>Akun anda.</strong>.`;
       tierWrap.classList.remove("hidden");
       submitBtn.classList.remove("hidden");
       submitBtn.disabled = false;
