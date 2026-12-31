@@ -374,9 +374,9 @@
       const bonus = TIER_BONUS[claimTicket] || 0;
 
       submitBtn.disabled = true;
-      submitBtn.textContent = "Memproses...";
+      submitBtn.textContent = "MEMPROSES...";
       statusBox.className = "mt-3 rounded-xl px-3 py-2.5 text-xs font-semibold border border-[#ffd700]/50 bg-[#0c1a3d] text-[#ffd700]";
-      statusBox.textContent = "Menginput data ke Google Sheets & mengirim ke Lark...";
+      statusBox.textContent = "SEDANG DALAM PROSES...";
 
       try {
         const res = await jsonpRequest({ action: "claim", id: activeMember.id, ticket: claimTicket, bonus });
