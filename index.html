@@ -57,6 +57,20 @@
       to { opacity: 1; transform: translateY(0) scale(1); }
     }
     .animate-fade-slide { animation: fadeSlide 0.22s ease-out forwards; }
+@keyframes bannerMarquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+.banner-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: bannerMarquee 16s linear infinite;
+}
+.banner-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+    
   </style>
 </head>
 <body class="min-h-screen w-full text-white flex items-center justify-center p-3 sm:p-5">
@@ -68,10 +82,15 @@
         alt="CLICKBET88 Ticket Collector Banner"
         class="w-full h-auto block object-cover"
       />
-      <div class="bg-gradient-to-r from-[#7f1d1d] via-[#b91c1c] to-[#7f1d1d] border-t border-[#ffd700]/60 py-1.5 px-3 text-center">
-        <p class="text-[11px] font-extrabold tracking-wide uppercase text-[#ffd700] drop-shadow">
-          &#9733; 1 Ticket Deposit minimal 25rb | Reset Data Setiap Bulan &#9733;
-        </p>
+<div class="bg-gradient-to-r from-[#7f1d1d] via-[#b91c1c] to-[#7f1d1d] border-t border-[#ffd700]/60 py-1.5 overflow-hidden">
+        <div class="banner-marquee-track text-[11px] font-extrabold tracking-wide uppercase text-[#ffd700] drop-shadow">
+          <span class="mx-6">
+            &#9733; Cari Web Resmi Anti-Ribet: Buka Google &rarr; Ketik <span class="text-white underline decoration-[#ffd700]">clickbet88.com</span> | 1 Ticket Depo Min 25rb &bull; Reset Tiap Bulan &#9733;
+          </span>
+          <span class="mx-6">
+            &#9733; Cari Web Resmi Anti-Ribet: Buka Google &rarr; Ketik <span class="text-white underline decoration-[#ffd700]">clickbet88.com</span> | 1 Ticket Depo Min 25rb &bull; Reset Tiap Bulan &#9733;
+          </span>
+        </div>
       </div>
     </div>
 
